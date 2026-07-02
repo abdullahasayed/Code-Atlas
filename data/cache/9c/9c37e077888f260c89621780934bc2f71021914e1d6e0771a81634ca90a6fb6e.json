@@ -1,0 +1,9 @@
+{
+"markdown": "The measuring pass of [[fbf42d878cdf3ac9|format_table]]: for every cell, widen that column to fit the longest value seen so far. After this loop `widths[i]` is the final width of column `i`.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "cli/orbit_cli.py::format_table#b2",
+"prompt_version": "1",
+"created_at": 1782968868.2142122
+}

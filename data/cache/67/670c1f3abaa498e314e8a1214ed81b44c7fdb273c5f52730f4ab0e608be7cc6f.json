@@ -1,0 +1,9 @@
+{
+"markdown": "### `config.py` — layered configuration\n\nImplements the classic three-layer config pattern in ~60 lines: hardcoded `DEFAULTS` → optional `orbit.json` file ([[222f402a0f2f4820|_read_config_file]]) → `ORBIT_*` environment variables ([[6f9673cf9f6dcb1b|_env_overrides]]), merged by [[8450cb9bdcd3541d|load_config]] into a frozen [[8b69510f706a1651|Config]] dataclass.\n\nTwo details worth noticing. First, type coercion is driven *by the default's type*: because `DEFAULTS[\"port\"]` is an int, `ORBIT_PORT=4821` is parsed with `int()`; because `auth_disabled` is a bool, `\"yes\"/\"on\"/\"1\"` all work. Second, unknown keys in `orbit.json` are silently dropped by the final `known = {…}` filter — a forgiving choice that prevents a stale config file from crashing startup, at the cost of hiding typos. Consumed by [[98d04240b4fdd3b9|serve]] and [[d1e99f0734a33618|main]].",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 2,
+"unit_qname": "shared/config.py",
+"prompt_version": "1",
+"created_at": 1782968868.2138581
+}

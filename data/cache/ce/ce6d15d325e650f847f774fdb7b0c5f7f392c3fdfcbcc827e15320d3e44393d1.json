@@ -1,0 +1,9 @@
+{
+"markdown": "`document.createElement(tag)` — the element that everything below decorates.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "web/dom.js::el#b1",
+"prompt_version": "1",
+"created_at": 1782968868.22336
+}

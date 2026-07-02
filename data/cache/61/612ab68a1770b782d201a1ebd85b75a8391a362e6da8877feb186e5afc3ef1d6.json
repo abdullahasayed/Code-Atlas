@@ -1,0 +1,9 @@
+{
+"markdown": "Defines [[bc557576277928c2|board_stats]] — dashboard aggregates.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "server/app.py::build_router#b8",
+"prompt_version": "1",
+"created_at": 1782968868.2211556
+}

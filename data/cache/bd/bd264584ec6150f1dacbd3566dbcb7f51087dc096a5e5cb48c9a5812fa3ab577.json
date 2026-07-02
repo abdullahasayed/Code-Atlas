@@ -1,0 +1,9 @@
+{
+"markdown": "Tally loop: one pass over tasks incrementing the status buckets. The `.get(…, 0)` fallback tolerates statuses outside the seeded four (belt-and-braces with validate-on-load).",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "server/storage.py::JsonStore.stats#b2",
+"prompt_version": "1",
+"created_at": 1782968868.2192597
+}

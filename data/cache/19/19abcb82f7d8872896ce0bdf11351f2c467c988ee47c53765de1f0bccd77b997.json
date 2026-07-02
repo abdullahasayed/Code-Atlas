@@ -1,0 +1,9 @@
+{
+"markdown": "Defines [[5e74f32c9e38e5d4|list_projects]] — the simplest read endpoint.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "server/app.py::build_router#b7",
+"prompt_version": "1",
+"created_at": 1782968868.221112
+}

@@ -1,0 +1,9 @@
+{
+"markdown": "**Hyperscript in twenty lines**: `el(\"button\", {class: \"btn\", onclick: fn}, \"Save\")` → a live element.\n\nThe attrs convention: keys starting with `on` + function values become `addEventListener` bindings (so `onclick` here is a listener, *not* the HTML attribute — no string-eval, and multiple handlers could coexist); `null`/`undefined` values are skipped (callers can pass conditional attributes without branching); the rest go through `setAttribute`. Children are `.flat()`-tened (arrays from `.map` nest without spreading), and raw strings become text nodes — never HTML, which makes this builder **XSS-safe by construction**: a task titled `<script>…` renders as literal text.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "web/dom.js::el",
+"prompt_version": "1",
+"created_at": 1782968868.223316
+}

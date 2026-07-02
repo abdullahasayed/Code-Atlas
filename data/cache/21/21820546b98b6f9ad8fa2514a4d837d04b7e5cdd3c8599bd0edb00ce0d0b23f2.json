@@ -1,0 +1,9 @@
+{
+"markdown": "**The dataclass validation hook — runs on every construction, no exceptions.** Reassigns `self.title` through [[544e8a0e9c00b56e|validate_title]] (normalization is a side effect of validation), then membership-checks `status` and `priority` against the module-level tuples. Because [[82d509fcac074a83|from_dict]] also constructs via `cls(**known)`, data loaded from disk is re-validated on every startup — corrupt files fail fast and loudly.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/models.py::Task.__post_init__",
+"prompt_version": "1",
+"created_at": 1782968868.217108
+}

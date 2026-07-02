@@ -1,0 +1,9 @@
+{
+"markdown": "Stores the normalized base URL — `replace(/\\/$/, \"\")` trims one trailing slash so `baseUrl + path` is always well-formed — and the optional token (`null` = anonymous, matching the sample's auth-disabled default).",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "web/api.js::OrbitApi.constructor",
+"prompt_version": "1",
+"created_at": 1782968868.2227192
+}

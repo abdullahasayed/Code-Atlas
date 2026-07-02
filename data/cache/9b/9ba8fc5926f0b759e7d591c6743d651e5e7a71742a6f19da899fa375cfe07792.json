@@ -1,0 +1,9 @@
+{
+"markdown": "Tolerant parse: `res.json().catch(() => ({}))` — error responses might be empty or non-JSON, and the error path must not itself throw a parse error.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "web/api.js::OrbitApi.request#b3",
+"prompt_version": "1",
+"created_at": 1782968868.2228947
+}

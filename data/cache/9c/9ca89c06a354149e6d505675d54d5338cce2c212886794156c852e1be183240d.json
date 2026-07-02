@@ -1,0 +1,9 @@
+{
+"markdown": "Formatting: builds one row per task (id, status, priority, [[79835121db70383a|age]], title) and prints them through [[fbf42d878cdf3ac9|format_table]].",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "cli/orbit_cli.py::cmd_list#b3",
+"prompt_version": "1",
+"created_at": 1782968868.2148714
+}

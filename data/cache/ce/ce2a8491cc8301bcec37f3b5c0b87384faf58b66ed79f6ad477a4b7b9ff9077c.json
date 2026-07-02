@@ -1,0 +1,9 @@
+{
+"markdown": "### `flask/`\n\nModule (directory `src/flask/`) holding 25 files and 7565 lines of code across markdown, python.\n\nSub-modules: [[3a3333b86bd37ddf|`json`]], [[7d8ad9970f23fe01|`sansio`]].\n\nKey files (by size): [[96fdca3917d3ee8e|`app.py`]], [[f600c8af0f03960a|`cli.py`]], [[ec4fbe15b78006e8|`helpers.py`]], [[729c9befad02f16f|`ctx.py`]], [[05989e46eac9920f|`sessions.py`]], [[34769b8fe32d7654|`config.py`]], [[96a723816154b7a9|`testing.py`]], [[264a2d588f471633|`wrappers.py`]].\n\nMost-referenced symbols inside: [[e6468b3172d3e251|`route`]], [[21e00d74ddd1b09d|`Flask`]], [[008103d6da10902d|`test_client`]], [[544a4a3df1cc32da|`test_request_context`]], [[f36981096a7c9b20|`render_template`]].",
+"generated_by": "structural",
+"model": null,
+"level": 3,
+"unit_qname": "src/flask",
+"prompt_version": "1",
+"created_at": 1782967911.685271
+}

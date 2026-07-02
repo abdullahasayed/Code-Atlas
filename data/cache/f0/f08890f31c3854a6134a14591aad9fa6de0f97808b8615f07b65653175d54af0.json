@@ -1,0 +1,9 @@
+{
+"markdown": "### `web/` — a framework-free browser client\n\nFour ES modules totalling ~300 lines that render the task board with plain DOM calls — the sample's demonstration that one-directional data flow is an idea, not a framework feature.\n\nThe layering mirrors the server's: [[6ab5034d39fb211e|api.js]] is the transport (fetch wrapper, typed errors), [[f312e34443fe7ccd|dom.js]] is infrastructure (a 20-line hyperscript helper, [[ca3bc2837795432a|debounce]]), [[f2f4477794ecb08c|views.js]] is pure state→DOM rendering with zero fetches, and [[64a6504017474fec|app.js]] owns the loop: user action → [[340ada642cb5bac3|OrbitApi]] call → [[7a3c5587e42815fd|refresh]] → full redraw via [[7032f22afd45b59d|renderTaskList]].\n\nThere is no diffing and no state subscription machinery: the board is small, so [[521bb8b1e4cc4e37|render]] rebuilds the whole DOM each time. That's a legitimate engineering trade at this scale — the interesting question for a reader is where that trade stops being legitimate.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 3,
+"unit_qname": "web",
+"prompt_version": "1",
+"created_at": 1782968868.2136245
+}

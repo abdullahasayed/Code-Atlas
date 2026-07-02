@@ -1,0 +1,9 @@
+{
+"markdown": "**Priority pill**: a `<span>` whose class ends with the priority name (`badge-urgent`…), so CSS owns the color mapping and adding a priority means a stylesheet edit, not a code edit.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "web/views.js::priorityBadge",
+"prompt_version": "1",
+"created_at": 1782968868.2237308
+}

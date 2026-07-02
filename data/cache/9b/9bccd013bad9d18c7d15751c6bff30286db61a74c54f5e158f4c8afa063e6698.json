@@ -1,0 +1,9 @@
+{
+"markdown": "Parse the timestamp *after* signature validation (a forged token never gets here), converting `ValueError` from `int()` into a uniform [[caf5f4ab13cde0b7|AuthError]].",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "server/auth.py::TokenAuth.verify#b5",
+"prompt_version": "1",
+"created_at": 1782968868.2205327
+}

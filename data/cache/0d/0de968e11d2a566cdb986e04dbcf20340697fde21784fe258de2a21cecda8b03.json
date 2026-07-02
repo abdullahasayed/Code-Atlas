@@ -1,0 +1,9 @@
+{
+"markdown": "Success: return the username — the only exit that isn't a raise, so callers can trust any non-exception return.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "server/auth.py::TokenAuth.verify#b7",
+"prompt_version": "1",
+"created_at": 1782968868.220648
+}

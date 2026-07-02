@@ -1,0 +1,9 @@
+{
+"markdown": "Validates the *destination* exists at all — moving to `\"bananas\"` is a [[bf087db09a336fbc|ValidationError]] (bad input), reserving [[a5ffcc805f581435|InvalidTransition]] for real statuses reached via an illegal arrow.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "server/models.py::Task.transition#b1",
+"prompt_version": "1",
+"created_at": 1782968868.2172365
+}

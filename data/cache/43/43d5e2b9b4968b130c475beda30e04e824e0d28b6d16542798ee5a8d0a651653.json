@@ -1,0 +1,9 @@
+{
+"markdown": "The standard mutation rhythm: API call, refresh on success, [[b5542836b73d7497|showError]] on failure — the same three beats as [[2abe8e39ecbc7c50|advance]] and [[2797fbdc8630ee7e|remove]].",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "web/app.js::OrbitApp.addTask#b2",
+"prompt_version": "1",
+"created_at": 1782968868.2247903
+}

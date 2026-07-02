@@ -1,0 +1,9 @@
+{
+"markdown": "**The controller class.** Owns the root node, the [[340ada642cb5bac3|API client]], and the state; every user-triggered mutation is an async method ([[3d6f4b6c58027c0c|addTask]], [[2abe8e39ecbc7c50|advance]], [[2797fbdc8630ee7e|remove]]) following one rhythm: call the API, then [[7a3c5587e42815fd|refresh]]; on failure, [[b5542836b73d7497|showError]]. Reads split between [[1f2a708a8d579025|visibleTasks]] (filter application) and [[521bb8b1e4cc4e37|render]] (full redraw). Note what it *doesn't* do: build DOM (that's [[f2f4477794ecb08c|views.js]]) or speak HTTP (that's [[6ab5034d39fb211e|api.js]]).",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 2,
+"unit_qname": "web/app.js::OrbitApp",
+"prompt_version": "1",
+"created_at": 1782968868.2244496
+}

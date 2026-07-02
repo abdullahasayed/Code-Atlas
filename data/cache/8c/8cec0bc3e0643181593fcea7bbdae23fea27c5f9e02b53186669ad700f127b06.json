@@ -1,0 +1,9 @@
+{
+"markdown": "**Declares Orbit's entire HTTP API and returns the populated [[76122cbdd40d32d0|Router]].**\n\nEach endpoint is a closure capturing `store` — dependency injection without a framework: handlers get their dependency from the enclosing scope, and testing means calling `build_router(fake_store)`. Every handler has the same shape, `(params, query, body) → (status, payload)`: pure request-to-response mapping, no `self`, no HTTP objects, trivially testable.\n\nThe route table at the bottom reads as API documentation: CRUD on `/api/tasks`, [[db82d779b06389cc|status transitions]] as a sub-resource POST, plus [[5e74f32c9e38e5d4|projects]] and [[bc557576277928c2|stats]]. Handlers freely let model exceptions escape — [[5b3a56e20eb7e5a6|_handle]] owns the translation to status codes.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/app.py::build_router",
+"prompt_version": "1",
+"created_at": 1782968868.2207341
+}

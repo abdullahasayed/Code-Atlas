@@ -1,0 +1,9 @@
+{
+"markdown": "**`GET /api/tasks/{id}`** — single-task read. `{id}` arrives via the router's named-group params; a `None` from [[1a8ba2088474169b|get_task]] becomes an explicit 404-with-message here (miss is a *response*, not an exception).",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/app.py::build_router.get_task",
+"prompt_version": "1",
+"created_at": 1782968868.2213824
+}

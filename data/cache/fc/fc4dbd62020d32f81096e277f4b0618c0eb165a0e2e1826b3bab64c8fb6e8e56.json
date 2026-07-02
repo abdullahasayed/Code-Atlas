@@ -1,0 +1,9 @@
+{
+"markdown": "**`GET /api/tasks[?status=…&project=…]`** — the board read. The `(query.get(\"status\") or [None])[0]` idiom unwraps `parse_qs`'s list-valued dict (it returns `{\"status\": [\"todo\"]}`) while defaulting absent keys to `None`, which [[f260547626d850e7|list_tasks]] treats as \"no filter\". Returns 200 with tasks in the store's canonical order, serialized via [[136ea9baad76650d|to_dict]].",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/app.py::build_router.list_tasks",
+"prompt_version": "1",
+"created_at": 1782968868.2212687
+}

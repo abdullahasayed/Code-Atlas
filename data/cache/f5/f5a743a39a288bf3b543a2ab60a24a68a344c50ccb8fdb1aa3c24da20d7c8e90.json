@@ -1,0 +1,9 @@
+{
+"markdown": "**Epoch seconds → \"3:07 PM, Jun 12\"** via `toLocaleString` with explicit options — respects the user's locale; note the `* 1000` (the server speaks seconds from Python's `time.time()`, JS wants milliseconds). Used for task rows in [[d1bca15ca8940306|renderTaskRow]].",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "web/dom.js::fmtDate",
+"prompt_version": "1",
+"created_at": 1782968868.223586
+}

@@ -1,0 +1,9 @@
+{
+"markdown": "**The ordered route table.** [[1d2a8bbdc3666147|add]] appends; [[7d1ba45b222bb0d3|dispatch]] scans linearly, first match wins — registration order is precedence, which keeps behavior perfectly predictable (no specificity scoring to reason about). Linear scan over seven routes is nothing; it'd be the thing to fix somewhere around a few hundred. Populated once by [[4ae02d480856c9c1|build_router]], consulted on every request by [[5b3a56e20eb7e5a6|_handle]].",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 2,
+"unit_qname": "server/router.py::Router",
+"prompt_version": "1",
+"created_at": 1782968868.2195468
+}

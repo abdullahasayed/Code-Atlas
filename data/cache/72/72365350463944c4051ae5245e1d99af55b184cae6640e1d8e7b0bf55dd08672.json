@@ -1,0 +1,9 @@
+{
+"markdown": "The normalize step: `split()` with no arguments splits on *any* whitespace run, so the rejoin collapses tabs/newlines/multiple spaces to single spaces and strips both ends — one idiom, three cleanups.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "server/models.py::validate_title#b1",
+"prompt_version": "1",
+"created_at": 1782968868.216844
+}

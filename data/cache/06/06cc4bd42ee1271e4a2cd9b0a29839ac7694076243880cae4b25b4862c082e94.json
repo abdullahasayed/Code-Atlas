@@ -1,0 +1,9 @@
+{
+"markdown": "### `README.md`\n\nThe sample repo's own description: what Orbit is (a real, small task tracker), why it ships inside CodeAtlas (to demonstrate all five abstraction levels on launch), and a level-by-level tour — L4 system shape down to L0 statement blocks. Written for humans browsing the sample; the code never reads it.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 2,
+"unit_qname": "README.md",
+"prompt_version": "1",
+"created_at": 1782968868.213776
+}

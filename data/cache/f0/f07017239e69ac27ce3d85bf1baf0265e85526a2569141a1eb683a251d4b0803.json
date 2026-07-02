@@ -1,0 +1,9 @@
+{
+"markdown": "Status filter, applied only when requested — `None` means \"all\", so the CLI's bare `orbit list` and the web's unfiltered board share this path.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "server/storage.py::JsonStore.list_tasks#b2",
+"prompt_version": "1",
+"created_at": 1782968868.2185912
+}

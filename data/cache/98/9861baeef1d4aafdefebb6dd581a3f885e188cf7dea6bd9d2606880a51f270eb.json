@@ -1,0 +1,9 @@
+{
+"markdown": "**Header strip from the `/api/stats` payload**: bold total plus a `todo: 3 · doing: 1 · …` breakdown joined with middots. Trusts the server's shape guarantee (all four statuses always present — see [[197f91e3e09bf547|JsonStore.stats]]), so no missing-key defensiveness needed.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "web/views.js::renderStats",
+"prompt_version": "1",
+"created_at": 1782968868.2241802
+}

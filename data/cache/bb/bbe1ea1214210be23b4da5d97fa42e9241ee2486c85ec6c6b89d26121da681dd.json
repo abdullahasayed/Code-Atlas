@@ -1,0 +1,9 @@
+{
+"markdown": "**A named bucket for grouping tasks** — `name`, generated `id`, display `color`. Validation in [[7291466d968c40fb|__post_init__]] mirrors Task's: normalized non-empty name, color must look like `#rgb`/`#rrggbb`. Tasks reference projects loosely by `project_id` with no referential integrity — deleting a project orphans its tasks' pointers, a documented simplification of the sample. Persisted by [[fb59dc961fcf87aa|JsonStore]], listed via [[5e74f32c9e38e5d4|list_projects]].",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 2,
+"unit_qname": "server/models.py::Project",
+"prompt_version": "1",
+"created_at": 1782968868.2177038
+}

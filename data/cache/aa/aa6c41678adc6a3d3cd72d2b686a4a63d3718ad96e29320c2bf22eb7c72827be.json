@@ -1,0 +1,9 @@
+{
+"markdown": "First hit returns immediately with the bound handler and extracted params — first-match-wins is what makes route precedence equal registration order.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "server/router.py::Router.dispatch#b2",
+"prompt_version": "1",
+"created_at": 1782968868.2197928
+}

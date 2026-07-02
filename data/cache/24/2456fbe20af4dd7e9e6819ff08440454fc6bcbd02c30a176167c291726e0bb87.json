@@ -1,0 +1,9 @@
+{
+"markdown": "**Reads and parses the request body, defensively.** Missing/zero Content-Length → `{}` (GETs and bodyless POSTs are fine); unparseable JSON → [[bf087db09a336fbc|ValidationError]], which the exception table turns into a clean 400 instead of a stack trace. Reads exactly `Content-Length` bytes — never blocks waiting for EOF on a keep-alive connection.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/app.py::OrbitHandler._read_body",
+"prompt_version": "1",
+"created_at": 1782968868.2217212
+}

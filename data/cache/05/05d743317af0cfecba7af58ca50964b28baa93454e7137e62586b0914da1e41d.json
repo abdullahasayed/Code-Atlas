@@ -1,0 +1,9 @@
+{
+"markdown": "**The three-layer merge: defaults ← `orbit.json` ← environment.** Later layers win, so ops can override a checked-in config file with one env var. The final `known = {k: merged[k] for k in DEFAULTS}` filter drops unknown keys before constructing [[8b69510f706a1651|Config]] — protecting the frozen dataclass from `TypeError` on unexpected fields. Called at startup by both [[98d04240b4fdd3b9|serve]] and [[d1e99f0734a33618|main]]; that shared call is what keeps both surfaces pointed at the same board file.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "shared/config.py::load_config",
+"prompt_version": "1",
+"created_at": 1782968868.2164733
+}

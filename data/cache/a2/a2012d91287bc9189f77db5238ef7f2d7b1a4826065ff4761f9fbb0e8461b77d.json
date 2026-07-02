@@ -1,0 +1,9 @@
+{
+"markdown": "**Renders rows as an aligned fixed-width text table** — the zero-dependency alternative to `tabulate` that [[e2ef1d5eb85af8af|cmd_list]] uses.\n\nTwo passes: first compute each column's width as the max of header and cell lengths, then emit header, a dashed rule, and data rows through the nested [[0cc3535466f8e807|line]] closure, which left-justifies each cell to its column width. Purely functional — takes lists, returns a string, no printing. Column count is assumed consistent across rows; a ragged row would raise `IndexError`.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "cli/orbit_cli.py::format_table",
+"prompt_version": "1",
+"created_at": 1782968868.2140713
+}

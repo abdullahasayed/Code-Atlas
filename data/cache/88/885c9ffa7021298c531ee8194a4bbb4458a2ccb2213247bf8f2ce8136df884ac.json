@@ -1,0 +1,9 @@
+{
+"markdown": "**Moves a task forward** (Start/Finish/Archive buttons → [[2c43d64f75cfd280|setStatus]]). The catch matters here more than anywhere: an illegal move answered 409 by [[db82d779b06389cc|the server]] surfaces the state machine's own explanation in the banner — the UI's flow map and the server's rules are kept honest by the server having the last word.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "web/app.js::OrbitApp.advance",
+"prompt_version": "1",
+"created_at": 1782968868.2248383
+}

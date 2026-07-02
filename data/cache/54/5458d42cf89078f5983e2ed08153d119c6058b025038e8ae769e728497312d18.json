@@ -1,0 +1,9 @@
+{
+"markdown": "**The one query every surface uses** — optional status/project filters, then the board's canonical ordering: priority rank (urgent → low), ties broken newest-first. The rank dict maps unknown priorities to 9 (sorted last, never crashing). CLI table and web board both display in exactly this order because both call this method — ordering is a *storage* decision here, made once.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/storage.py::JsonStore.list_tasks",
+"prompt_version": "1",
+"created_at": 1782968868.218508
+}

@@ -1,0 +1,9 @@
+{
+"markdown": "**Cheap constructor: no I/O.** Stores the path, creates the `RLock`, initializes empty dicts and the `_loaded=False` flag. The file isn't read until the first query triggers [[546eb47f56e4a0ff|load]] — so merely importing/constructing a store never fails, only using one can.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/storage.py::JsonStore.__init__",
+"prompt_version": "1",
+"created_at": 1782968868.2181542
+}

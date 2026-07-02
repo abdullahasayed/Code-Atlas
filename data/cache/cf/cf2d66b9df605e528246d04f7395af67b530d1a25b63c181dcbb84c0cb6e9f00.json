@@ -1,0 +1,9 @@
+{
+"markdown": "The atomic dance: `mkstemp` in the target's own directory (cross-filesystem renames aren't atomic), write + implicit flush via the context manager, `os.replace` to swap it in, and a `finally` that unlinks the temp file if anything failed before the swap.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "server/storage.py::JsonStore.save#b2",
+"prompt_version": "1",
+"created_at": 1782968868.2184448
+}

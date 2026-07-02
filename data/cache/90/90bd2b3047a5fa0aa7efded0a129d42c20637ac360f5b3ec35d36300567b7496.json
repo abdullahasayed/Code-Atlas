@@ -1,0 +1,9 @@
+{
+"markdown": "**Mints a token for a user**: payload `user:unix_now`, then `payload:signature`. The one validation — no `:` in usernames — protects the token's own delimiter format from injection (a user named `alice:0` could otherwise shift the timestamp field). Timestamp in the clear is fine: it's signed, so tampering with it invalidates the token.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/auth.py::TokenAuth.issue",
+"prompt_version": "1",
+"created_at": 1782968868.2202342
+}

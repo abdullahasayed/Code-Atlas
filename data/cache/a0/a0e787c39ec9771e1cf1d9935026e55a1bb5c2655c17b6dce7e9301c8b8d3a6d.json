@@ -1,0 +1,9 @@
+{
+"markdown": "**The request pipeline, and the exception→status-code table that is this file's core idea.**\n\nParse URL → [[7d1ba45b222bb0d3|dispatch]] → miss? consult [[b47a5668132c2af9|allowed_methods]] to answer 405-with-allowed-list vs 404 → hit? [[57ab8b516d11bc49|auth]], invoke the handler with `(params, query, body)`, send its `(status, payload)`.\n\nThe `except` ladder encodes HTTP policy for the entire app: [[caf5f4ab13cde0b7|AuthError]]→401, [[a5ffcc805f581435|InvalidTransition]]→409 (must precede its parent!), [[bf087db09a336fbc|ValidationError]]→400, [[87024421060b9209|StorageError]]→500. Order matters because Python matches the first compatible clause — swap 409 and 400 and every illegal transition misreports as a validation error. Models raise domain truth; this ladder alone decides what that means in HTTP.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/app.py::OrbitHandler._handle",
+"prompt_version": "1",
+"created_at": 1782968868.2219536
+}

@@ -1,0 +1,9 @@
+{
+"markdown": "Assemble the payload: total, the by-status dict, and the project count — exactly what [[8455fd097ab80d4b|renderStats]] destructures on the other side of the wire.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "server/storage.py::JsonStore.stats#b3",
+"prompt_version": "1",
+"created_at": 1782968868.2192955
+}

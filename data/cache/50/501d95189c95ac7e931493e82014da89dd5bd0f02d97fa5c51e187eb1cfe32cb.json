@@ -1,0 +1,9 @@
+{
+"markdown": "**The signing primitive**: HMAC-SHA256 over the payload with the server key, hex-encoded. Both [[a0a5da7fa5dbec13|issue]] and [[96f8301f9b225861|verify]] call this same function — signing and verification can't drift apart because they're literally the same code.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/auth.py::TokenAuth._sign",
+"prompt_version": "1",
+"created_at": 1782968868.2201822
+}

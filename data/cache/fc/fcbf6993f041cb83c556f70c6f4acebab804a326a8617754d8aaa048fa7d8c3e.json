@@ -1,0 +1,9 @@
+{
+"markdown": "### `test2`\n\nFunction of [[5c503fe14e83d73d|`test_appgroup_app_context`]] (2 lines, lines 334–335).\n\nControl flow: no explicit return (likely used for its side effects).\n\n**Calls** [[767735b52793d475|`echo`]].",
+"generated_by": "structural",
+"model": null,
+"level": 1,
+"unit_qname": "tests/test_cli.py::test_appgroup_app_context.test2",
+"prompt_version": "1",
+"created_at": 1782968113.4514916
+}

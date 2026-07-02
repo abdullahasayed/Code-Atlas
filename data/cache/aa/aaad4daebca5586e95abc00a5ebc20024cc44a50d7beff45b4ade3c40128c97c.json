@@ -1,0 +1,9 @@
+{
+"markdown": "## flask-test\n\nCodebase with 214 source files and ~26,204 lines, written mainly in python (54%), markdown (42%), html (1%), toml (1%).\n\nIt is organized into 5 top-level modules: [[88f580abfd78f72b|`docs`]], [[bc9a3e7ef779908e|`src`]], [[d301bdfc0ce0db7e|`tests`]], [[0537516633762623|`examples`]], [[2173fcb1f5db9572|`.github`]].\n\nRoot-level files: [[d1ccef978023f973|`CHANGES.rst`]], [[2f9fde444f2429aa|`pyproject.toml`]], [[e4b2e37271789fe5|`README.md`]], [[8493657328a43e37|`.pre-commit-config.yaml`]], [[7a13667c34df834c|`LICENSE.txt`]], [[941c1bc09e6165aa|`.readthedocs.yaml`]].\n\nLikely entry points: [[a1fb0f02d493b763|`app`]], [[4d8ca825535276ef|`index`]], [[4857300ddf9fb95a|`__main__.py`]], [[f600c8af0f03960a|`cli.py`]], [[77b07d180942b4ad|`server.rst`]].\n\nThe most heavily referenced units — good places to start reading — are [[e6468b3172d3e251|`route`]], [[3513da07bc617ac9|`get`]], [[21e00d74ddd1b09d|`Flask`]], [[008103d6da10902d|`test_client`]], [[544a4a3df1cc32da|`test_request_context`]].\n\nMain external dependencies: `flask`, `werkzeug`, `pytest`, `os`, `datetime`, `sys`, `click`, `jinja2`, `functools`, `typing`.\n\n*Structural overview — configure an LLM backend (see README) for a narrative architecture write-up.*",
+"generated_by": "structural",
+"model": null,
+"level": 4,
+"unit_qname": "",
+"prompt_version": "1",
+"created_at": 1782967911.6835551
+}

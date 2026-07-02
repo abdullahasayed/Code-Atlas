@@ -1,0 +1,9 @@
+{
+"markdown": "**The constant-time compare.** `hmac.compare_digest` examines every byte regardless of where a mismatch occurs, so timing can't leak how many leading bytes were correct — the difference between a secure check and `==`.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "server/auth.py::TokenAuth.verify#b4",
+"prompt_version": "1",
+"created_at": 1782968868.2204852
+}

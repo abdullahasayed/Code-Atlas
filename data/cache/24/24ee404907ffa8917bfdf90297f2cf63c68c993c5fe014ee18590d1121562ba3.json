@@ -1,0 +1,9 @@
+{
+"markdown": "Recompute the expected signature over `user:issued_at` with the server key — the verification half of [[eddb03215c85227f|_sign]]'s mint.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "server/auth.py::TokenAuth.verify#b3",
+"prompt_version": "1",
+"created_at": 1782968868.2204425
+}

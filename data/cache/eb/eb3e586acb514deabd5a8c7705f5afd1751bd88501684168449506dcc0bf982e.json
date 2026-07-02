@@ -1,0 +1,9 @@
+{
+"markdown": "The TTL gate: tokens older than `TOKEN_TTL_SECONDS` (one week) are rejected even though authentic — bounding the damage window of a leaked token.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "server/auth.py::TokenAuth.verify#b6",
+"prompt_version": "1",
+"created_at": 1782968868.2205954
+}

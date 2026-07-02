@@ -1,0 +1,9 @@
+{
+"markdown": "**The whole board**: buckets tasks into `todo/doing/done` columns (archived is deliberately absent — this view shows the *active* board), then renders each as a `<section>` with a counted heading and a `<ul>` of [[d1bca15ca8940306|rows]]. Handlers thread through untouched — this function is pure plumbing between state shape and DOM shape.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "web/views.js::renderTaskList",
+"prompt_version": "1",
+"created_at": 1782968868.2239883
+}

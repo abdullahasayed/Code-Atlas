@@ -1,0 +1,9 @@
+{
+"markdown": "### `storage.py` — the only file that touches the disk\n\nOne class, [[fb59dc961fcf87aa|JsonStore]], owning one JSON file: full board in memory, atomic write-back on every mutation. Both the [[7e71a395a5f6f523|HTTP server]] and the [[dd133ba0ef68087f|CLI]] construct a JsonStore over the same path (from [[8450cb9bdcd3541d|shared config]]), which is the mechanism that keeps two independent processes consistent — the file is the database.\n\nThe two ideas worth stealing: **atomic saves** in [[35308a9a7dafc2c4|save]] (write a temp file, `os.replace` over the target — a crash can lose the newest write but can never corrupt the file), and **validate-on-load** in [[546eb47f56e4a0ff|load]] (rehydrating through [[82d509fcac074a83|Task.from_dict]] re-runs model validation, so hand-edited garbage fails at startup with a clear [[87024421060b9209|StorageError]], not deep inside a request). An `RLock` serializes mutations from the threaded HTTP server.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 2,
+"unit_qname": "server/storage.py",
+"prompt_version": "1",
+"created_at": 1782968868.2179556
+}

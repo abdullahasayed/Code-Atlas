@@ -1,0 +1,9 @@
+{
+"markdown": "DOM assembly: `Object.entries → map` into `<section>` columns — heading with live count, then the `<ul>` of mapped [[d1bca15ca8940306|rows]]; the nested-array children flatten inside [[61834b1f3b77b1c0|el]].",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "web/views.js::renderTaskList#b3",
+"prompt_version": "1",
+"created_at": 1782968868.224135
+}

@@ -1,0 +1,9 @@
+{
+"markdown": "The three-bucket accumulator — object literal keyed by status, insertion order = column order on screen.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "web/views.js::renderTaskList#b1",
+"prompt_version": "1",
+"created_at": 1782968868.2240348
+}

@@ -1,0 +1,9 @@
+{
+"markdown": "The `done` subcommand: takes an id **or unique prefix** (the resolution logic lives in [[f4161caa1785c1e9|cmd_done]], not here), bound to that handler.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "cli/orbit_cli.py::build_parser#b4",
+"prompt_version": "1",
+"created_at": 1782968868.2155433
+}

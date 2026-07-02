@@ -1,0 +1,9 @@
+{
+"markdown": "The success path: persist via [[2e3b3cb5a559a834|upsert_task]], print `added <id> <title>` for the user, and return exit code 0.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "cli/orbit_cli.py::cmd_add#b2",
+"prompt_version": "1",
+"created_at": 1782968868.2145746
+}

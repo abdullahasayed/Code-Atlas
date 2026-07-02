@@ -1,0 +1,9 @@
+{
+"markdown": "The fetch call. `body === null ? undefined : JSON.stringify(body)` is deliberate: passing `undefined` (not `\"null\"`!) to fetch omits the body entirely for GET/DELETE.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "web/api.js::OrbitApi.request#b2",
+"prompt_version": "1",
+"created_at": 1782968868.2228618
+}

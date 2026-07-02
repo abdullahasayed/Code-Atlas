@@ -1,0 +1,9 @@
+{
+"markdown": "The empty-body early return: zero length yields `{}` so handlers can call `body.get(...)` unconditionally.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "server/app.py::OrbitHandler._read_body#b2",
+"prompt_version": "1",
+"created_at": 1782968868.2218025
+}

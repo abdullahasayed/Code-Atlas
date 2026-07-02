@@ -1,0 +1,9 @@
+{
+"markdown": "Defines [[8855e7ab8c2d46db|delete_task]] — boolean-to-status-code mapping.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "server/app.py::build_router#b6",
+"prompt_version": "1",
+"created_at": 1782968868.2210236
+}

@@ -1,0 +1,9 @@
+{
+"markdown": "**Mount function**: find `#orbit-root`, construct [[fa2e80a789d921c0|OrbitApp]], kick off the first [[7a3c5587e42815fd|refresh]], return the instance (handy for console poking). The module-level code below it handles the classic race: if the document is already parsed, run now; otherwise wait for `DOMContentLoaded` — correct regardless of when the script loads.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "web/app.js::bootstrap",
+"prompt_version": "1",
+"created_at": 1782968868.225198
+}

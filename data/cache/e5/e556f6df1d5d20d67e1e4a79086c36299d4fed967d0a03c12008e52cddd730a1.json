@@ -1,0 +1,9 @@
+{
+"markdown": "**Reads `orbit.json` and returns its dict — or `{}` on any problem.** Missing file, permission error, malformed JSON: all collapse to \"no file-level overrides\" rather than a crash, because a broken optional config file shouldn't take down startup. The trade-off: a typo'd `orbit.json` is silently ignored. Middle layer of [[8450cb9bdcd3541d|load_config]]'s precedence chain.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "shared/config.py::_read_config_file",
+"prompt_version": "1",
+"created_at": 1782968868.216122
+}

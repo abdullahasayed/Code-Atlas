@@ -1,0 +1,9 @@
+{
+"markdown": "**Validates a project on construction**: whitespace-normalizes the name (same idiom as [[544e8a0e9c00b56e|validate_title]]) and rejects empties; then a shape check on `color` — leading `#`, length 4 or 7. It doesn't verify hex digits, a deliberate looseness: the color only ever reaches CSS, where a bad value degrades harmlessly.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/models.py::Project.__post_init__",
+"prompt_version": "1",
+"created_at": 1782968868.2177649
+}

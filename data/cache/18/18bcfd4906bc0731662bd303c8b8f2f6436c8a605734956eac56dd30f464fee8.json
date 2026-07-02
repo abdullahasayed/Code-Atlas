@@ -1,0 +1,9 @@
+{
+"markdown": "**The fetch client.** One core method, [[cf7b386f84f8f673|request]], plus five one-liner endpoint wrappers ([[ee87c1236268e44c|listTasks]], [[cc28788d4c2801fc|createTask]], [[2c43d64f75cfd280|setStatus]], [[fc0a8d5845cf7111|deleteTask]], [[a034637966d2e670|stats]]) that mirror the server's route table in [[4ae02d480856c9c1|build_router]] one-for-one — reading the two side by side shows the whole wire contract.\n\nConstructor takes a base URL (trailing slash stripped once, so path concatenation can't double-slash) and an optional bearer token for when the server's [[57ab8b516d11bc49|auth gate]] is armed.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 2,
+"unit_qname": "web/api.js::OrbitApi",
+"prompt_version": "1",
+"created_at": 1782968868.2226748
+}

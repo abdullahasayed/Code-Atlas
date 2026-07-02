@@ -1,0 +1,9 @@
+{
+"markdown": "The unconditional [[521bb8b1e4cc4e37|render]] — outside the try/catch on purpose: whatever just happened, paint it.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "web/app.js::OrbitApp.refresh#b2",
+"prompt_version": "1",
+"created_at": 1782968868.224658
+}

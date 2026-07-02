@@ -1,0 +1,9 @@
+{
+"markdown": "**Insert-or-replace a task, then persist immediately.** Lock → load → dict assignment (keyed by `task.id`, so create and update are the same operation) → atomic [[35308a9a7dafc2c4|save]]. Write-through means a power cut after this returns loses nothing. Callers: [[13ee741f16cb857e|create_task]], [[db82d779b06389cc|update_status]], [[4b02ccafa03d2e1b|cmd_add]], [[f4161caa1785c1e9|cmd_done]].",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/storage.py::JsonStore.upsert_task",
+"prompt_version": "1",
+"created_at": 1782968868.2188346
+}

@@ -1,0 +1,9 @@
+{
+"markdown": "Defines [[efe6a6524111cd6f|get_task]] — the 404-on-None pattern.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "server/app.py::build_router#b4",
+"prompt_version": "1",
+"created_at": 1782968868.2209165
+}

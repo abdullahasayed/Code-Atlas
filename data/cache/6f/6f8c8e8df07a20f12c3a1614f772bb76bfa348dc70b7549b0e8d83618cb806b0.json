@@ -1,0 +1,9 @@
+{
+"markdown": "**The composition root: build everything, then block forever.**\n\nOrder tells the dependency story: [[8450cb9bdcd3541d|config]] → [[fb59dc961fcf87aa|store]] → [[4ae02d480856c9c1|router]] (closing over the store) → [[edda8adc8bcba5e1|auth]] — all attached to [[ca70e95337f9cf68|OrbitHandler]] as class attributes (see that class for why) — then `ThreadingHTTPServer` (threaded so a slow client can't stall the board; safe because [[fb59dc961fcf87aa|JsonStore]] locks internally) and `serve_forever` with a KeyboardInterrupt → clean `shutdown`. Accepting an optional `config` parameter makes the whole server testable with injected settings.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/app.py::serve",
+"prompt_version": "1",
+"created_at": 1782968868.2223988
+}

@@ -1,0 +1,9 @@
+{
+"markdown": "**Handler for `orbit rm <id>`** — deletes by exact id. [[bd24ae5e91fd183c|delete_task]] returns whether anything was removed, and that boolean maps directly to the exit code: 0 with a confirmation, or 1 with `no task '<id>'` on stderr. Unlike [[f4161caa1785c1e9|cmd_done]], deletion deliberately does *not* accept prefixes — destructive operations demand the full id.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "cli/orbit_cli.py::cmd_rm",
+"prompt_version": "1",
+"created_at": 1782968868.215247
+}

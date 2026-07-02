@@ -1,0 +1,9 @@
+{
+"markdown": "**\"The data file exists but can't be used\"** — unreadable or unparseable JSON, wrapped with the path and underlying cause. Distinct from validation errors: this is an operational problem (disk, corruption), so [[5b3a56e20eb7e5a6|the HTTP layer]] maps it to **500**, not 4xx. Raised only in [[546eb47f56e4a0ff|load]].",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 2,
+"unit_qname": "server/storage.py::StorageError",
+"prompt_version": "1",
+"created_at": 1782968868.2180266
+}

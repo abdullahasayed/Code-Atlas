@@ -1,0 +1,9 @@
+{
+"markdown": "**Declares the entire CLI grammar** — four subcommands, their flags, and their handlers — in one place.\n\nThe binding trick is `set_defaults(fn=cmd_*)`: each subparser stores its handler function in the parsed namespace, so [[d1e99f0734a33618|main]] can invoke `args.fn(store, args)` without a dispatch table or if/elif chain. Adding a fifth command means adding one block here and one `cmd_*` function — nothing else changes. `choices=` on `--priority` and `--status` makes argparse reject bad values before any Orbit code runs.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "cli/orbit_cli.py::build_parser",
+"prompt_version": "1",
+"created_at": 1782968868.2153215
+}

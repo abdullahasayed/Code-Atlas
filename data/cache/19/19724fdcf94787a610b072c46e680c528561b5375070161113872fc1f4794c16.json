@@ -1,0 +1,9 @@
+{
+"markdown": "Defines [[db82d779b06389cc|update_status]] — the state-machine endpoint.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "server/app.py::build_router#b5",
+"prompt_version": "1",
+"created_at": 1782968868.2209685
+}

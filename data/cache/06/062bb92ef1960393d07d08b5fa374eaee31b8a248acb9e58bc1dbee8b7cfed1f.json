@@ -1,0 +1,9 @@
+{
+"markdown": "**`GET /api/stats`** — passes [[197f91e3e09bf547|JsonStore.stats]] straight through: totals, per-status counts, project count. Feeds [[8455fd097ab80d4b|renderStats]] in the header of the web UI.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/app.py::build_router.board_stats",
+"prompt_version": "1",
+"created_at": 1782968868.2215803
+}

@@ -1,0 +1,9 @@
+{
+"markdown": "### `api.js` — the transport layer, and the only file that knows fetch exists\n\nExports [[340ada642cb5bac3|OrbitApi]] (five endpoint methods over one [[cf7b386f84f8f673|request]] core) and [[6ddcb1c5aad3654e|ApiError]] (a typed error carrying the HTTP status and the server's message).\n\nThe contract it gives the rest of the client: *every* method returns parsed JSON or throws ApiError — so [[64a6504017474fec|app.js]] never touches `fetch`, headers, or status codes. When [[db82d779b06389cc|the server]] answers 409 for an illegal transition, the model's own error message rides the ApiError up to the UI banner unchanged: the state machine in [[b644d0bdea239f54|Task.transition]] is effectively speaking directly to the user.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 2,
+"unit_qname": "web/api.js",
+"prompt_version": "1",
+"created_at": 1782968868.2225218
+}

@@ -1,0 +1,9 @@
+{
+"markdown": "### `auth.py` — stateless HMAC bearer tokens\n\nSession-table-free auth: a token is `user:issued_at:signature` where the signature is HMAC-SHA256 over the first two parts with a server secret. Verification = recompute and compare; possession of a valid signature proves the server issued it. The whole scheme is [[edda8adc8bcba5e1|one class]] plus [[caf5f4ab13cde0b7|one exception]].\n\nReal crypto hygiene despite the size: constant-time comparison (`hmac.compare_digest`) against timing attacks, and a TTL check so leaked tokens age out. Real limitations too, worth knowing when you graduate from the sample: no revocation (can't invalidate one token without rotating the secret for all), and the payload is *authenticated but not encrypted* (anyone can read the username; nobody can forge it). Enforced per-request in [[57ab8b516d11bc49|_check_auth]], though the sample config ships with auth disabled.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 2,
+"unit_qname": "server/auth.py",
+"prompt_version": "1",
+"created_at": 1782968868.2199614
+}

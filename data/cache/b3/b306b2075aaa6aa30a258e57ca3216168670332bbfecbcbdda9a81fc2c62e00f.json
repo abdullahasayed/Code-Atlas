@@ -1,0 +1,9 @@
+{
+"markdown": "**Handler for `orbit done <id-or-prefix>`** — the CLI's most interesting handler because of two behaviors.\n\nFirst, git-style prefix matching: if the exact id misses, it scans [[f260547626d850e7|list_tasks]] for tasks whose id *starts with* the argument and accepts only a unique match — ambiguous or absent prefixes are errors. Second, the transition itself goes through [[b644d0bdea239f54|Task.transition]], so marking an archived task \"done\" fails with the same state-machine error the HTTP API would return (as a 409). Persists via [[2e3b3cb5a559a834|upsert_task]] only after the transition succeeds.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "cli/orbit_cli.py::cmd_done",
+"prompt_version": "1",
+"created_at": 1782968868.2149315
+}

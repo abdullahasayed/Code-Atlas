@@ -1,0 +1,9 @@
+{
+"markdown": "**Removes every child of a node** via the `while (firstChild) removeChild` loop — unlike `innerHTML = \"\"` it also detaches listeners cleanly. [[521bb8b1e4cc4e37|render]] calls this before each full redraw.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "web/dom.js::clear",
+"prompt_version": "1",
+"created_at": 1782968868.223538
+}

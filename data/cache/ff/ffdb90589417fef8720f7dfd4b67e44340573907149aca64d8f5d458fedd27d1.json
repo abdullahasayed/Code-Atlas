@@ -1,0 +1,9 @@
+{
+"markdown": "**Handler for `orbit list [--status s]`** — prints the board as a table.\n\nDelegates filtering *and* ordering to [[f260547626d850e7|JsonStore.list_tasks]] (urgent-first, then newest-first), so the CLI shows tasks in exactly the same order as the web board. Empty results get a friendly message rather than a bare table header. Each row is `[id, status, priority, age, title]` with age humanized by [[79835121db70383a|format_age]], rendered by [[fbf42d878cdf3ac9|format_table]].",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "cli/orbit_cli.py::cmd_list",
+"prompt_version": "1",
+"created_at": 1782968868.2146652
+}

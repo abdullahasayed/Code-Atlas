@@ -1,0 +1,9 @@
+{
+"markdown": "Stdlib hook for GET → [[5b3a56e20eb7e5a6|_handle]]. The naming (`do_GET`) is `BaseHTTPRequestHandler`'s contract, hence the noqa.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/app.py::OrbitHandler.do_GET",
+"prompt_version": "1",
+"created_at": 1782968868.222181
+}

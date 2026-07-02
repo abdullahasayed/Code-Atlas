@@ -1,0 +1,9 @@
+{
+"markdown": "**The read half of the loop — and the app's only data entry point.** Fetches tasks and stats concurrently (`Promise.all` — one round-trip latency, not two), commits both to state, clears any stale error; on failure, distinguishes [[6ddcb1c5aad3654e|ApiError]] (show the server's words) from network failure (\"cannot reach the Orbit server\"). Ends with [[521bb8b1e4cc4e37|render]] *unconditionally* — success and failure both repaint, so the screen never shows stale state silently.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "web/app.js::OrbitApp.refresh",
+"prompt_version": "1",
+"created_at": 1782968868.2245498
+}

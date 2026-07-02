@@ -1,0 +1,9 @@
+{
+"markdown": "**Silences stdlib's per-request stderr logging** by overriding it to a no-op — keeps the sample's console clean. The comment owns up: a real service would log structuredly instead of not at all.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/app.py::OrbitHandler.log_message",
+"prompt_version": "1",
+"created_at": 1782968868.2223513
+}

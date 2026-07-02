@@ -1,0 +1,9 @@
+{
+"markdown": "The miss value `(None, {})`: tuple-shaped like a hit, so the caller unpacks unconditionally and checks the handler for `None` — no try/except in the dispatch path.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "server/router.py::Router.dispatch#b3",
+"prompt_version": "1",
+"created_at": 1782968868.2198343
+}

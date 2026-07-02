@@ -1,0 +1,9 @@
+{
+"markdown": "The `add` subcommand: positional `title`, `--priority` restricted by `choices=` to the four levels [[2f5b059f53733d94|models.py]] accepts, handler bound to [[4b02ccafa03d2e1b|cmd_add]].",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "cli/orbit_cli.py::build_parser#b2",
+"prompt_version": "1",
+"created_at": 1782968868.2154408
+}

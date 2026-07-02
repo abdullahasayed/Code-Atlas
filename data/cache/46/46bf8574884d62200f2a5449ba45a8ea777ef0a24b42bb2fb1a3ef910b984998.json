@@ -1,0 +1,9 @@
+{
+"markdown": "Stdlib hook for POST → [[5b3a56e20eb7e5a6|_handle]] — same one-liner as its siblings; the method string is the only difference.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/app.py::OrbitHandler.do_POST",
+"prompt_version": "1",
+"created_at": 1782968868.2222292
+}

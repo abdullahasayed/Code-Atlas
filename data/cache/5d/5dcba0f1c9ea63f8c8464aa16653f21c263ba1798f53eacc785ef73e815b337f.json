@@ -1,0 +1,9 @@
+{
+"markdown": "**`POST /api/tasks`** with `{title, priority}` — the server constructs and validates the [[e3876ebbf09286c3|Task]]; a bad title comes back as a 400 → thrown [[6ddcb1c5aad3654e|ApiError]].",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "web/api.js::OrbitApi.createTask",
+"prompt_version": "1",
+"created_at": 1782968868.223045
+}

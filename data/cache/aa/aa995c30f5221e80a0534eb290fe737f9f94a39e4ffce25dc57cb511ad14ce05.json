@@ -1,0 +1,9 @@
+{
+"markdown": "Creates the empty [[76122cbdd40d32d0|Router]] the closures below will be registered into — `store` arrives as the function argument and is captured by every handler.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "server/app.py::build_router#b1",
+"prompt_version": "1",
+"created_at": 1782968868.2207773
+}

@@ -1,0 +1,9 @@
+{
+"markdown": "**Closure that formats one row**: pads each cell to its column's width (`ljust`) and joins with two spaces. Captures `widths` from the enclosing [[fbf42d878cdf3ac9|format_table]] scope, which is why it's defined after both measuring passes.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "cli/orbit_cli.py::format_table.line",
+"prompt_version": "1",
+"created_at": 1782968868.2143555
+}

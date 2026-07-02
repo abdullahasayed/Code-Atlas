@@ -1,0 +1,9 @@
+{
+"markdown": "The form: new-task input + filter input + Add button. `onsubmit` prevents the browser's page reload, reads the title input, delegates to [[3d6f4b6c58027c0c|addTask]], clears the field; the filter input feeds the debounced search from the constructor.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "web/app.js::OrbitApp.render#b3",
+"prompt_version": "1",
+"created_at": 1782968868.225129
+}

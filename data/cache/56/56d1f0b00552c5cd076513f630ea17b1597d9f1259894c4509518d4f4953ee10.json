@@ -1,0 +1,9 @@
+{
+"markdown": "**The atomic write — the file-integrity core of the sample.**\n\nSerializes both dicts to a temp file *in the same directory* (same filesystem — required for an atomic rename), then `os.replace(tmp, path)`, which the OS guarantees is all-or-nothing on POSIX and Windows. A crash before the replace leaves the old file intact; after, the new one — never a half-written hybrid. The `finally` cleans up the temp file on failure, and `mkdir(parents=True)` makes first-run \"just work\". Called by every mutator while holding the lock.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/storage.py::JsonStore.save",
+"prompt_version": "1",
+"created_at": 1782968868.218359
+}

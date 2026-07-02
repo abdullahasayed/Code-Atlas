@@ -1,0 +1,9 @@
+{
+"markdown": "The `list` subcommand: optional `--status` filter (choices mirror the model's `STATUSES`), bound to [[e2ef1d5eb85af8af|cmd_list]].",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "cli/orbit_cli.py::build_parser#b3",
+"prompt_version": "1",
+"created_at": 1782968868.2154994
+}

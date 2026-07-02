@@ -1,0 +1,9 @@
+{
+"markdown": "**`POST /api/tasks/{id}/status`** — the endpoint the web client's Start/Finish/Archive buttons hit, and the HTTP face of the state machine.\n\nFetch (404 if absent) → [[b644d0bdea239f54|transition]] with the body's status — note `body.get(\"status\", \"\")`, so a missing field becomes a ValidationError from the model, not a KeyError — → persist → 200. An illegal move raises [[a5ffcc805f581435|InvalidTransition]], which [[5b3a56e20eb7e5a6|_handle]] maps to **409 Conflict**; the web client shows that message verbatim in its error banner. Status is modeled as a sub-resource POST rather than a task PATCH precisely because transitions have *rules* — the URL shape advertises that.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/app.py::build_router.update_status",
+"prompt_version": "1",
+"created_at": 1782968868.221441
+}

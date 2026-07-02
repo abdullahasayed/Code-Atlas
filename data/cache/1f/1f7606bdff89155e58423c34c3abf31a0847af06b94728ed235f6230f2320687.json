@@ -1,0 +1,9 @@
+{
+"markdown": "**`DELETE /api/tasks/{id}`** — maps [[bd24ae5e91fd183c|delete_task]]'s boolean straight to 404-or-200, echoing the deleted id so clients can reconcile optimistic UI.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/app.py::build_router.delete_task",
+"prompt_version": "1",
+"created_at": 1782968868.22149
+}

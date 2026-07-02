@@ -1,0 +1,9 @@
+{
+"markdown": "**One row of the routing table**: HTTP method, original path (kept for debugging), compiled pattern, handler callable. A frozen-in-spirit dataclass whose only behavior is [[3f4584e59564c41a|match]]. Constructed exclusively by [[1d2a8bbdc3666147|Router.add]].",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 2,
+"unit_qname": "server/router.py::Route",
+"prompt_version": "1",
+"created_at": 1782968868.2194495
+}

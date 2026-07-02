@@ -1,0 +1,9 @@
+{
+"markdown": "**Which methods *would* match this path?** Ignores method, collects `route.method` for every pattern hit, returns them sorted. Exists for one reason: letting [[5b3a56e20eb7e5a6|_handle]] distinguish \"no such resource\" (404) from \"resource exists, wrong verb\" (405 + `allowed` list in the body) — correct HTTP semantics from a toy router.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/router.py::Router.allowed_methods",
+"prompt_version": "1",
+"created_at": 1782968868.2198837
+}

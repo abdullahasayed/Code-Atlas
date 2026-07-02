@@ -1,0 +1,9 @@
+{
+"markdown": "The success exit: parsed JSON, already an object — callers destructure immediately.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "web/api.js::OrbitApi.request#b5",
+"prompt_version": "1",
+"created_at": 1782968868.222975
+}

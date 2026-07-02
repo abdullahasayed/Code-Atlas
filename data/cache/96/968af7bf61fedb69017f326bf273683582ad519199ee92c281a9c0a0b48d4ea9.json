@@ -1,0 +1,9 @@
+{
+"markdown": "The board: [[7032f22afd45b59d|renderTaskList]] over the filtered tasks, with `onAdvance`/`onDelete` arrows closing over `this` — the point where pure views get wired to app behavior.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "web/app.js::OrbitApp.render#b4",
+"prompt_version": "1",
+"created_at": 1782968868.2251642
+}

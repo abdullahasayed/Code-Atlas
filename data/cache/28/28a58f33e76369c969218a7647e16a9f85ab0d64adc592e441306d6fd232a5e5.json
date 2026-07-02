@@ -1,0 +1,9 @@
+{
+"markdown": "### `cli/` — a second consumer that keeps the layering honest\n\nOne file, [[dd133ba0ef68087f|orbit_cli.py]], implements `orbit add / list / done / rm` with argparse. Its architectural significance outweighs its size: it imports [[e3876ebbf09286c3|Task]] and [[fb59dc961fcf87aa|JsonStore]] straight from the server module and **bypasses HTTP entirely**, operating on the same JSON file the server serves.\n\nBecause both surfaces share the model layer, an illegal operation fails identically in both: [[f4161caa1785c1e9|cmd_done]] hits the same [[b644d0bdea239f54|Task.transition]] state machine that the web client triggers through the API. If you're auditing whether \"business logic lives in one place\" is actually true in a codebase, a second entry point like this is exactly where to look.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 3,
+"unit_qname": "cli",
+"prompt_version": "1",
+"created_at": 1782968868.2135286
+}

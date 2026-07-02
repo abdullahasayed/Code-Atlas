@@ -1,0 +1,9 @@
+{
+"markdown": "**The four-line entry point**: parse argv via [[c8ced2d82f01310c|build_parser]], load shared settings with [[8450cb9bdcd3541d|load_config]], open the [[fb59dc961fcf87aa|JsonStore]] at the configured `data_file`, and tail-call the selected `args.fn` handler, propagating its int as the process exit code. Because config comes from the same loader the server uses, CLI and server always agree on which JSON file is the board.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "cli/orbit_cli.py::main",
+"prompt_version": "1",
+"created_at": 1782968868.2159827
+}

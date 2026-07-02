@@ -1,0 +1,9 @@
+{
+"markdown": "Wipe the root with [[b2ecc7a993edbd14|clear]] — the redraw starts from a blank slate every time.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "web/app.js::OrbitApp.render#b1",
+"prompt_version": "1",
+"created_at": 1782968868.2250426
+}

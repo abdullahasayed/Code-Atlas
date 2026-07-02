@@ -1,0 +1,9 @@
+{
+"markdown": "Setup: an empty result dict, then the loop header iterating `DEFAULTS` — the defaults dict doubles as the schema of known setting names.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "shared/config.py::_env_overrides#b1",
+"prompt_version": "1",
+"created_at": 1782968868.216282
+}

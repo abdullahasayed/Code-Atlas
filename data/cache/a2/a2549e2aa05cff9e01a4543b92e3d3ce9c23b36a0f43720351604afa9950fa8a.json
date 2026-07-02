@@ -1,0 +1,9 @@
+{
+"markdown": "### `router.py` — URL dispatch in eighty dependency-free lines\n\nThe answer to \"which code handles `POST /api/tasks/abc123/status`?\". Three pieces: [[e4109c3e061b23a6|compile_path]] turns `{id}`-style patterns into regexes with named groups; [[45ef8174c558d41a|Route]] is one (method, pattern, handler) binding; [[76122cbdd40d32d0|Router]] is the ordered table with first-match-wins [[7d1ba45b222bb0d3|dispatch]].\n\nTwo design choices worth noticing. Dispatch returns `(None, {})` on a miss instead of raising — a routing miss is a normal outcome (404), not an exceptional one, so the caller ([[5b3a56e20eb7e5a6|_handle]]) stays exception-free on the hot path. And [[b47a5668132c2af9|allowed_methods]] exists purely to answer *\"wrong method or wrong path?\"* — the difference between a proper 405-with-Allow-header and a 404, a courtesy many hand-rolled routers skip.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 2,
+"unit_qname": "server/router.py",
+"prompt_version": "1",
+"created_at": 1782968868.219344
+}

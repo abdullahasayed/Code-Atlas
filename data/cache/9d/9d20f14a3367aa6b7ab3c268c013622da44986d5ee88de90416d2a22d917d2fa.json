@@ -1,0 +1,9 @@
+{
+"markdown": "**`GET /api/stats`** — dashboard numbers from [[197f91e3e09bf547|JsonStore.stats]], fetched in parallel with tasks during [[7a3c5587e42815fd|refresh]].",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "web/api.js::OrbitApi.stats",
+"prompt_version": "1",
+"created_at": 1782968868.2231858
+}

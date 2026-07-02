@@ -1,0 +1,9 @@
+{
+"markdown": "The guarded transition: [[b644d0bdea239f54|transition('done')]] enforces the state machine (e.g. `archived → done` is illegal); a [[bf087db09a336fbc|ValidationError]] becomes a stderr message and exit 1 without saving anything.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "cli/orbit_cli.py::cmd_done#b3",
+"prompt_version": "1",
+"created_at": 1782968868.2151165
+}

@@ -1,0 +1,9 @@
+{
+"markdown": "The ordering: sort key is `(priority_rank, -created_at)` — urgent first, then newest first within a rank. `rank.get(p, 9)` future-proofs against priorities this version doesn't know.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "server/storage.py::JsonStore.list_tasks#b4",
+"prompt_version": "1",
+"created_at": 1782968868.2186775
+}

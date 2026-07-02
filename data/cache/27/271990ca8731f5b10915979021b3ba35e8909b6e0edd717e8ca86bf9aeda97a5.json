@@ -1,0 +1,9 @@
+{
+"markdown": "**Board-level aggregates for the web dashboard header**: total tasks, per-status counts (all four statuses always present, zeros included), project count. Pre-seeding the status dict means the client never needs missing-key handling — shape stability as an API courtesy. Served by [[bc557576277928c2|board_stats]] and rendered by [[8455fd097ab80d4b|renderStats]].",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/storage.py::JsonStore.stats",
+"prompt_version": "1",
+"created_at": 1782968868.2191732
+}

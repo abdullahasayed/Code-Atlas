@@ -1,0 +1,9 @@
+{
+"markdown": "**`GET /api/projects`** — the whole projects list, alphabetized by [[e1872c6bdc100f3d|the store]]. Two lines; the simplest handler and a good first read.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/app.py::build_router.list_projects",
+"prompt_version": "1",
+"created_at": 1782968868.2215304
+}

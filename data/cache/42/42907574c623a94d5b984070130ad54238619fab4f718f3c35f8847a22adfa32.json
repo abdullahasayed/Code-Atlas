@@ -1,0 +1,9 @@
+{
+"markdown": "Fetches the legal destination set for the task's *current* status from `ALLOWED_TRANSITIONS` — the dict-of-sets encoding of the state diagram.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "server/models.py::Task.transition#b2",
+"prompt_version": "1",
+"created_at": 1782968868.2173085
+}

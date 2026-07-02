@@ -1,0 +1,9 @@
+{
+"markdown": "Fetch: one call to [[f260547626d850e7|list_tasks]] with the optional `--status` filter — the store does the filtering and sorting, not the CLI.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "cli/orbit_cli.py::cmd_list#b1",
+"prompt_version": "1",
+"created_at": 1782968868.214731
+}

@@ -1,0 +1,9 @@
+{
+"markdown": "The `rm` subcommand (exact id only, bound to [[00823158cee3692d|cmd_rm]]) and the `return p` that hands the finished parser back to [[d1e99f0734a33618|main]].",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "cli/orbit_cli.py::build_parser#b5",
+"prompt_version": "1",
+"created_at": 1782968868.2159257
+}

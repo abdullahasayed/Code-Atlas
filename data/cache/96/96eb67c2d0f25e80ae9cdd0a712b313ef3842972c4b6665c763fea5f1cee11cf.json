@@ -1,0 +1,9 @@
+{
+"markdown": "**Frozen dataclass holding one process's settings** — host, port, data file, auth secret, auth toggle. `frozen=True` means neither the server nor the CLI can mutate config after [[8450cb9bdcd3541d|load_config]] builds it; any \"just tweak it at runtime\" temptation is a compile-away. Passed whole into [[98d04240b4fdd3b9|serve]] and read field-by-field there.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 2,
+"unit_qname": "shared/config.py::Config",
+"prompt_version": "1",
+"created_at": 1782968868.2160547
+}

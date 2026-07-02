@@ -1,0 +1,9 @@
+{
+"markdown": "**All projects, alphabetically by case-folded name** — presentation ordering decided in storage, same philosophy as [[f260547626d850e7|list_tasks]]. Serves [[5e74f32c9e38e5d4|the projects endpoint]].",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/storage.py::JsonStore.list_projects",
+"prompt_version": "1",
+"created_at": 1782968868.2190669
+}

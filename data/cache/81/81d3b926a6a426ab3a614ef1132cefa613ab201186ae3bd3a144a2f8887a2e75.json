@@ -1,0 +1,9 @@
+{
+"markdown": "**The central domain object: one unit of work moving across the board.**\n\nFields tell the story: `title` (validated), `status` (one of `todo/doing/done/archived`), `priority`, optional `project_id`, free-form `tags`, and paired timestamps. Everything except `title` has a default, so `Task(title=\"x\")` is a fully valid new task — defaults *are* the creation policy.\n\nBehavior is deliberately thin: [[b644d0bdea239f54|transition]] is the only interesting method, enforcing `ALLOWED_TRANSITIONS`; [[001dc19d8f275063|touch]] maintains `updated_at`; [[136ea9baad76650d|to_dict]]/[[82d509fcac074a83|from_dict]] are the JSON boundary. Validation runs in [[5c38ae009a78f473|__post_init__]], so both construction paths — fresh from user input, or rehydrated from disk by [[546eb47f56e4a0ff|JsonStore.load]] — pass the same checks. A hand-edited data file with a bogus status fails at load, not at some later mutation.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 2,
+"unit_qname": "server/models.py::Task",
+"prompt_version": "1",
+"created_at": 1782968868.2170274
+}

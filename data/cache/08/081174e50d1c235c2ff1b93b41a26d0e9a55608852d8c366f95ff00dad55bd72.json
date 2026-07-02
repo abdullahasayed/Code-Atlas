@@ -1,0 +1,9 @@
+{
+"markdown": "**The state machine's enforcement point — the most important dozen lines in the sample.**\n\nLooks up the current status's allowed destinations in `ALLOWED_TRANSITIONS` and either mutates (`status`, then [[001dc19d8f275063|touch]]) or raises [[a5ffcc805f581435|InvalidTransition]] with a message that names *both* the illegal arrow and the legal ones — an error you can act on. Unknown statuses raise plain [[bf087db09a336fbc|ValidationError]] first (bad input ≠ bad state). Returns `self` for chaining.\n\nEvery consumer funnels through here: [[db82d779b06389cc|update_status]] over HTTP (409 on failure), [[f4161caa1785c1e9|cmd_done]] from the CLI, and the web client's Finish/Archive buttons via [[2abe8e39ecbc7c50|advance]]. One rule, one place, three surfaces.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/models.py::Task.transition",
+"prompt_version": "1",
+"created_at": 1782968868.2171726
+}

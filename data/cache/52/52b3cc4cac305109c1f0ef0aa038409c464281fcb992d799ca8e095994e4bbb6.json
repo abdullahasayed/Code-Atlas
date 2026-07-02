@@ -1,0 +1,9 @@
+{
+"markdown": "**`POST /api/tasks`** — creation, where *constructing the model is the validation*. [[82d509fcac074a83|Task.from_dict]] drops unknown keys and re-runs `__post_init__`; a bad title or priority raises [[bf087db09a336fbc|ValidationError]] which [[5b3a56e20eb7e5a6|_handle]] turns into 400 — this handler has no validation code of its own. Persists via [[2e3b3cb5a559a834|upsert_task]] and returns **201** with the full task (including its generated id, which the client needs).",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/app.py::build_router.create_task",
+"prompt_version": "1",
+"created_at": 1782968868.2213259
+}

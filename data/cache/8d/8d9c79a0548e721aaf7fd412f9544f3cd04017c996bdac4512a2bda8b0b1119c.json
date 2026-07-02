@@ -1,0 +1,9 @@
+{
+"markdown": "Optimistic exact lookup: [[1a8ba2088474169b|get_task]] with the argument as-is; `None` here doesn't fail yet — it falls through to prefix matching.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "cli/orbit_cli.py::cmd_done#b1",
+"prompt_version": "1",
+"created_at": 1782968868.2149882
+}

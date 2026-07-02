@@ -1,0 +1,9 @@
+{
+"markdown": "**Turns an epoch timestamp into a compact age like `42s`, `7m`, `3h`, `5d`** — the `age` column in [[e2ef1d5eb85af8af|cmd_list]]'s table.\n\nIt walks three (limit, suffix) pairs — 60s, 3600s, 86400s — and returns at the first bucket the delta fits in; anything ≥1 day falls through to `d`. The `max(0, …)` guards against clock skew producing negative ages. The inner expression is denser than it needs to be (the seconds case is special-cased inside the loop) — a candidate for simplification if you touch this file.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "cli/orbit_cli.py::format_age",
+"prompt_version": "1",
+"created_at": 1782968868.2140024
+}

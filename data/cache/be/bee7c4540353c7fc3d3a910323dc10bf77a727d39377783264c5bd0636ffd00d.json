@@ -1,0 +1,9 @@
+{
+"markdown": "### `shared/` — one config loader, two consumers\n\nA single file, [[fcdbcade78852b71|config.py]], holding the settings logic both entry points share. [[98d04240b4fdd3b9|The server]] and [[d1e99f0734a33618|the CLI]] each call [[8450cb9bdcd3541d|load_config]] at startup, so `ORBIT_DATA_FILE=/tmp/x.json` redirects *both* surfaces at once — the property that keeps them operating on the same board.\n\nPrecedence is defaults ← `orbit.json` ← `ORBIT_*` env vars, merged into a frozen [[8b69510f706a1651|Config]] dataclass. Freezing matters: config is read once and can't drift mid-process.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 3,
+"unit_qname": "shared",
+"prompt_version": "1",
+"created_at": 1782968868.2136981
+}

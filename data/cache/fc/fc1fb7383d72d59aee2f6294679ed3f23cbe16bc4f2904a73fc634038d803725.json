@@ -1,0 +1,9 @@
+{
+"markdown": "**Normalizes and validates a task title, returning the cleaned value.** `\" \".join(title.split())` collapses runs of whitespace (tabs, newlines, doubles) into single spaces and trims the ends — so `\"  fix   bug \"` becomes `\"fix bug\"`. Empty-after-cleaning and >200 chars raise [[bf087db09a336fbc|ValidationError]]. Called from [[5c38ae009a78f473|Task.__post_init__]], meaning there is no code path that constructs a Task with a dirty title.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/models.py::validate_title",
+"prompt_version": "1",
+"created_at": 1782968868.2167919
+}

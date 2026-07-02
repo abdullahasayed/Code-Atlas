@@ -1,0 +1,9 @@
+{
+"markdown": "The status gate: non-`ok` becomes a thrown [[6ddcb1c5aad3654e|ApiError]] carrying the server's message when present, `HTTP <code>` otherwise — the server's [[2f5b059f53733d94|model-layer]] error text survives to the UI.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "web/api.js::OrbitApi.request#b4",
+"prompt_version": "1",
+"created_at": 1782968868.2229316
+}

@@ -1,0 +1,9 @@
+{
+"markdown": "Statement group (lines 86–90) of [[1cd607156439f6f5|`remove_ctx`]], 5 lines long.\n\nBegins with `def wrapper(self: Flask, *args: t.Any, **kwargs: t.Any) -> t.Any:`.\n\nInvokes `wrapper`, `isinstance`.\n\n*Structural summary — configure an LLM backend for a line-by-line explanation of this block.*",
+"generated_by": "structural",
+"model": null,
+"level": 0,
+"unit_qname": "src/flask/app.py::remove_ctx#b1",
+"prompt_version": "1",
+"created_at": 1782967911.686773
+}

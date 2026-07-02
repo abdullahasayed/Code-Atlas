@@ -1,0 +1,9 @@
+{
+"markdown": "Return the finished node — `el` calls compose, so whole subtrees build as one nested expression.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "web/dom.js::el#b4",
+"prompt_version": "1",
+"created_at": 1782968868.2234914
+}

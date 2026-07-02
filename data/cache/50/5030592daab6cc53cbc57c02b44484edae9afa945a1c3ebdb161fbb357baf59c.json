@@ -1,0 +1,9 @@
+{
+"markdown": "**The gatekeeper: token in, username out, or [[caf5f4ab13cde0b7|AuthError]].**\n\nChecks run cheapest-first: shape (exactly 3 `:`-parts), then signature — recomputed via [[eddb03215c85227f|_sign]] and compared with **`hmac.compare_digest`**, the constant-time comparison that prevents attackers from forging signatures byte-by-byte via response timing — then timestamp parseability, then TTL (one week). Signature-before-TTL matters: expiry only means something once you know the token is authentic. Called by [[57ab8b516d11bc49|_check_auth]] on every request when auth is enabled.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/auth.py::TokenAuth.verify",
+"prompt_version": "1",
+"created_at": 1782968868.2202842
+}

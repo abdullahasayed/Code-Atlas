@@ -1,0 +1,9 @@
+{
+"markdown": "The try/catch around the parallel fetch: `Promise.all` destructured straight into state on success (plus `error = null` — recovery clears old banners); the catch's `instanceof ApiError` picks between the server's message and the generic unreachable text.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "web/app.js::OrbitApp.refresh#b1",
+"prompt_version": "1",
+"created_at": 1782968868.224591
+}

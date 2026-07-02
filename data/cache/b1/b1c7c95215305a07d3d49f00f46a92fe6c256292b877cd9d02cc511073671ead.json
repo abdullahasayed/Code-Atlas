@@ -1,0 +1,9 @@
+{
+"markdown": "**The stdlib-to-router adapter.** Python's `BaseHTTPRequestHandler` instantiates per connection and calls `do_GET`/`do_POST`/`do_DELETE`; those [[bf9d652cb85b659c|three-line stubs]] all funnel into [[5b3a56e20eb7e5a6|_handle]], which owns dispatch, auth, and the exception→status-code table.\n\nThe `router`/`auth`/`config` collaborators arrive as *class attributes* set by [[98d04240b4fdd3b9|serve]] before the server starts — the pragmatic dodge for stdlib's awkward handler-instantiation contract (you hand the server a class, not an instance, so there's nowhere to pass constructor args). Plumbing helpers: [[b5c544617b1195a8|_send_json]] (all responses), [[799de28d4c1150ed|_read_body]] (safe JSON parse), [[57ab8b516d11bc49|_check_auth]] (bearer verification, honoring the config kill-switch).",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 2,
+"unit_qname": "server/app.py::OrbitHandler",
+"prompt_version": "1",
+"created_at": 1782968868.2216241
+}

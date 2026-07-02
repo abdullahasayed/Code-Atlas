@@ -1,0 +1,9 @@
+{
+"markdown": "Conditional prefix sections: the [[95c46bf04d7c6a71|error banner]] (whose dismiss callback clears state and re-renders) and the [[8455fd097ab80d4b|stats strip]] once stats have loaded.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "web/app.js::OrbitApp.render#b2",
+"prompt_version": "1",
+"created_at": 1782968868.2250898
+}

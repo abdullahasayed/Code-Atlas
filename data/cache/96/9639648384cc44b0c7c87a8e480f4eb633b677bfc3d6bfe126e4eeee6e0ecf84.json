@@ -1,0 +1,9 @@
+{
+"markdown": "The attrs loop with its three-way convention: `on*` + function → listener; null/undefined → skipped; everything else → `setAttribute`. The skip rule is what lets [[f2f4477794ecb08c|views]] pass optional attributes inline.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "web/dom.js::el#b2",
+"prompt_version": "1",
+"created_at": 1782968868.2234137
+}

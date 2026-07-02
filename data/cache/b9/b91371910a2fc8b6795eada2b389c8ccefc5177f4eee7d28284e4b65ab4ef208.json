@@ -1,0 +1,9 @@
+{
+"markdown": "**Classic trailing-edge debounce**: each call cancels the pending timer and re-arms it, so `fn` runs once, `wait` ms after the burst ends. The timer id lives in the closure — each debounced function is independent. Wraps the filter-box handler in [[4ee4c302dcffa183|OrbitApp's constructor]] so a fast typist triggers one re-render, not ten.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "web/dom.js::debounce",
+"prompt_version": "1",
+"created_at": 1782968868.2236207
+}

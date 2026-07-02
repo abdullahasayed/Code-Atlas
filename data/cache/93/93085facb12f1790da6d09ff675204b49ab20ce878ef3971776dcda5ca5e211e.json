@@ -1,0 +1,9 @@
+{
+"markdown": "Stdlib hook for DELETE → [[5b3a56e20eb7e5a6|_handle]]. Only these three verbs are wired; anything else gets stdlib's default 501.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/app.py::OrbitHandler.do_DELETE",
+"prompt_version": "1",
+"created_at": 1782968868.2223165
+}

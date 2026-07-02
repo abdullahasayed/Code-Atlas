@@ -1,0 +1,9 @@
+{
+"markdown": "### `dom.js` — the 40 lines that replace a framework\n\nFour utilities: [[61834b1f3b77b1c0|el]] (hyperscript element builder — the workhorse), [[b2ecc7a993edbd14|clear]] (empty a node), [[6fdbed93134c8dc4|fmtDate]] (locale timestamp), [[ca3bc2837795432a|debounce]] (burst-collapser for the search box).\n\nEverything [[f2f4477794ecb08c|views.js]] renders is built with `el`, so the app's entire DOM creation has one code path. No dependencies, no globals; each function is independently understandable — which is exactly the pedagogical point of this file.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 2,
+"unit_qname": "web/dom.js",
+"prompt_version": "1",
+"created_at": 1782968868.2232313
+}

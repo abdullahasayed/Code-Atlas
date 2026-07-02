@@ -1,0 +1,9 @@
+{
+"markdown": "**One-line error path**: stash the message (falling back to `String(err)` for non-Error throwables), re-render. Every mutation's catch funnels here — one banner, one behavior.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "web/app.js::OrbitApp.showError",
+"prompt_version": "1",
+"created_at": 1782968868.2249327
+}

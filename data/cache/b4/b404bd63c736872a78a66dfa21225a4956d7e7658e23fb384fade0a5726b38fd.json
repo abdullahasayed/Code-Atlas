@@ -1,0 +1,9 @@
+{
+"markdown": "**Registers a binding**: uppercases the method, compiles the pattern via [[e4109c3e061b23a6|compile_path]] (once, at startup — never per request), wraps everything in a [[45ef8174c558d41a|Route]], appends. Order of `add` calls in [[4ae02d480856c9c1|build_router]] is match precedence.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/router.py::Router.add",
+"prompt_version": "1",
+"created_at": 1782968868.2196383
+}

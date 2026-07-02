@@ -1,0 +1,9 @@
+{
+"markdown": "**Id → [[e3876ebbf09286c3|Task]] or `None`.** A dict lookup after ensuring [[546eb47f56e4a0ff|load]] — `None` (not an exception) for misses, letting callers choose their own failure mode: 404 in [[efe6a6524111cd6f|the HTTP handler]], prefix-search fallback in [[f4161caa1785c1e9|cmd_done]].",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/storage.py::JsonStore.get_task",
+"prompt_version": "1",
+"created_at": 1782968868.2187443
+}

@@ -1,0 +1,9 @@
+{
+"markdown": "**Handler for `orbit add \"title\" [--priority p]`** — creates a task and persists it.\n\nConstructing [[e3876ebbf09286c3|Task]] is the validation step: `__post_init__` normalizes the title and checks the priority, raising [[bf087db09a336fbc|ValidationError]] for bad input, which this handler converts to a stderr message and exit code 1. On success it calls [[2e3b3cb5a559a834|upsert_task]] (which saves to disk immediately) and echoes the new task's short id — the id you'll pass to `orbit done` later.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "cli/orbit_cli.py::cmd_add",
+"prompt_version": "1",
+"created_at": 1782968868.214432
+}

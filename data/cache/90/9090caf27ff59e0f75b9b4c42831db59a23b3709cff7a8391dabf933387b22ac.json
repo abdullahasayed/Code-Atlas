@@ -1,0 +1,9 @@
+{
+"markdown": "### `orbit_cli.py` — the command-line surface\n\nA complete argparse CLI in one file: `add`, `list`, `done`, `rm`. The pattern is textbook and worth copying: [[c8ced2d82f01310c|build_parser]] declares subcommands and binds each to a `cmd_*` function via `set_defaults(fn=…)`, so [[d1e99f0734a33618|main]] is four lines — parse, load config, open store, call `args.fn`.\n\nEvery command receives the same [[fb59dc961fcf87aa|JsonStore]] the HTTP server uses (no HTTP round-trip), and error handling is uniform: `cmd_*` functions print to stderr and return exit codes instead of raising, so scripting `orbit` in a shell behaves properly. Nice touches: [[f4161caa1785c1e9|cmd_done]] accepts unique id *prefixes* like git does, and [[fbf42d878cdf3ac9|format_table]] renders aligned output with zero dependencies.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 2,
+"unit_qname": "cli/orbit_cli.py",
+"prompt_version": "1",
+"created_at": 1782968868.2139263
+}

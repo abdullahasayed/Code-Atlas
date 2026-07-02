@@ -1,0 +1,9 @@
+{
+"markdown": "**The single funnel for every HTTP call the client makes.**\n\nBuilds JSON headers (plus `Authorization: Bearer …` when a token is set), serializes the body only when one is given (`undefined` keeps GETs bodyless), fetches, then applies the two-step response rule: parse JSON *tolerantly* (`.catch(() => ({}))` — an empty or non-JSON error body still yields an object), then throw [[6ddcb1c5aad3654e|ApiError]] with the server's `error` field on any non-2xx. Success returns parsed data. Centralizing this means retry logic, timeouts, or auth refresh would each be a one-place change.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "web/api.js::OrbitApi.request",
+"prompt_version": "1",
+"created_at": 1782968868.2227721
+}

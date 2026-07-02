@@ -1,0 +1,9 @@
+{
+"markdown": "Load, then pre-seed the counter dict with all four statuses at zero — the response shape is fixed regardless of board contents.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "server/storage.py::JsonStore.stats#b1",
+"prompt_version": "1",
+"created_at": 1782968868.2192163
+}

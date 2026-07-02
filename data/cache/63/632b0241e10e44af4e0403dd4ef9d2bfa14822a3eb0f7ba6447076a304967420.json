@@ -1,0 +1,9 @@
+{
+"markdown": "The idempotence gate: `_loaded` short-circuits repeat calls, so sprinkling `self.load()` at the top of every query costs one attribute check.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "server/storage.py::JsonStore.load#b1",
+"prompt_version": "1",
+"created_at": 1782968868.2182705
+}

@@ -1,0 +1,9 @@
+{
+"markdown": "**Remove by id; report whether anything was removed.** `dict.pop(id, None)` gives existence and removal in one step; saving only when something changed avoids pointless disk writes. The boolean return becomes 404-vs-200 in [[8855e7ab8c2d46db|the HTTP handler]] and exit-code-vs-message in [[00823158cee3692d|cmd_rm]].",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/storage.py::JsonStore.delete_task",
+"prompt_version": "1",
+"created_at": 1782968868.21888
+}

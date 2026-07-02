@@ -1,0 +1,9 @@
+{
+"markdown": "Wires the collaborators: root node, injected-or-default [[340ada642cb5bac3|OrbitApi]] (injectable for testing), fresh state from [[20d38609bc1d8bbf|createState]], and the search handler pre-wrapped in [[ca3bc2837795432a|debounce]] — lowercasing the query once here so [[1f2a708a8d579025|visibleTasks]] compares case-insensitively without re-lowering per keystroke.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "web/app.js::OrbitApp.constructor",
+"prompt_version": "1",
+"created_at": 1782968868.2245038
+}

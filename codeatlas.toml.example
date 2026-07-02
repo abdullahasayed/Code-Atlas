@@ -1,0 +1,22 @@
+# CodeAtlas LLM configuration (optional — copy to codeatlas.toml).
+# Environment variables take precedence over this file.
+# With no config at all, CodeAtlas runs fully offline: the bundled sample
+# uses its curated cache and everything else gets structural explanations.
+
+[llm]
+# backend: auto | anthropic | openai | ollama | structural
+backend = "auto"
+
+# --- Anthropic ---------------------------------------------------------
+# anthropic_api_key = "sk-ant-…"
+# anthropic_model  = "claude-sonnet-4-5"
+
+# --- OpenAI-compatible (OpenAI, Together, vLLM, LM Studio, …) ----------
+# openai_api_key  = "sk-…"
+# openai_base_url = "https://api.openai.com/v1"
+# openai_model    = "gpt-4o-mini"
+
+# --- Ollama (local) ----------------------------------------------------
+# set backend = "ollama" to use
+# ollama_base_url = "http://localhost:11434"
+# ollama_model    = "qwen2.5-coder:7b"

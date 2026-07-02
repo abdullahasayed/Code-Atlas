@@ -1,0 +1,9 @@
+{
+"markdown": "Initializes `widths` from the headers — every column starts at least as wide as its title, so short data never truncates the header row.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "cli/orbit_cli.py::format_table#b1",
+"prompt_version": "1",
+"created_at": 1782968868.2141492
+}

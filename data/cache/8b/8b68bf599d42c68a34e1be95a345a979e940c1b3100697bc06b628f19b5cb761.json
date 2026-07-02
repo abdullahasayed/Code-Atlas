@@ -1,0 +1,9 @@
+{
+"markdown": "**One exception for every way a token can be bad** — missing, malformed, forged, expired. Subclasses `PermissionError` (the closest stdlib semantic). Deliberately coarse: [[5b3a56e20eb7e5a6|the HTTP layer]] maps any AuthError to a single **401** so responses don't leak *which* check failed — \"bad signature\" vs \"expired\" is useful information to an attacker probing tokens.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 2,
+"unit_qname": "server/auth.py::AuthError",
+"prompt_version": "1",
+"created_at": 1782968868.2200215
+}

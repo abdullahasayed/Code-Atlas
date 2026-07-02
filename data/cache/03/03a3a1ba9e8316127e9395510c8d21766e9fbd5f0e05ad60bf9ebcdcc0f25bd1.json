@@ -1,0 +1,9 @@
+{
+"markdown": "**Generates a 12-hex-char id** by truncating `uuid4`. Short enough to type in the CLI (and to prefix-match in [[f4161caa1785c1e9|cmd_done]]), random enough for a single-user board — 48 bits gives ~50% collision odds only around 16 million tasks. A real multi-tenant system would keep the full UUID; the truncation is a usability trade, not an oversight.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/models.py::new_id",
+"prompt_version": "1",
+"created_at": 1782968868.2167425
+}

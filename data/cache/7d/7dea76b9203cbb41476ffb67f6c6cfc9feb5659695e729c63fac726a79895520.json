@@ -1,0 +1,9 @@
+{
+"markdown": "Parse the URL (path vs query string) and ask [[7d1ba45b222bb0d3|dispatch]] which handler owns this request — `handler is None` signals a routing miss.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "server/app.py::OrbitHandler._handle#b1",
+"prompt_version": "1",
+"created_at": 1782968868.222001
+}

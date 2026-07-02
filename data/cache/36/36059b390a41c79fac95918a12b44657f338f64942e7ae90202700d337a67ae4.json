@@ -1,0 +1,9 @@
+{
+"markdown": "**One task → one `<li>`**: title, [[931ee16ff6f3015b|priority badge]], [[6fdbed93134c8dc4|formatted date]], and the action buttons.\n\nThe advance button is *derived, not stored*: `STATUS_FLOW[task.status]` names the next status (`todo→doing→done→archived`) and `STATUS_LABEL` the verb (\"Start\"/\"Finish\"/\"Archive\"); archived tasks get no button because the flow map has no entry — UI possibilities stay in lockstep with the data. Clicks call the injected `onAdvance`/`onDelete` callbacks; the row itself never talks to the API.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "web/views.js::renderTaskRow",
+"prompt_version": "1",
+"created_at": 1782968868.223769
+}

@@ -1,0 +1,9 @@
+{
+"markdown": "**Delete flow** (✕ → [[fc0a8d5845cf7111|deleteTask]] → refresh). Same rhythm as its siblings; a 404 (someone else deleted it first) shows in the banner and the refresh reconciles the board anyway.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "web/app.js::OrbitApp.remove",
+"prompt_version": "1",
+"created_at": 1782968868.2248833
+}

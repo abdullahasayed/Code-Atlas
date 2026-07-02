@@ -1,0 +1,9 @@
+{
+"markdown": "### `run`\n\nMethod of [[21e00d74ddd1b09d|`Flask`]] (122 lines, lines 632–753).\n\nIts docstring says: *“Runs the application on a local development server. Do not use ``run()`` in a production setting. It is not intended to meet security and performance requirements for a production server. Instead, see :doc:`/deploying/index` for WSGI server recommendations. If the :attr:`debug` flag is set the serve”*\n\nSignature: `run( self, host: str | None = None, port: int | None = None, debug: bool | None = None, load_dotenv: bool = True, *…`.\n\nControl flow: 10 branchs, returns a value.\n\n**Calls** [[1bc1d76872b0f6cf|`get`]], [[59fddd936b3dc926|`load_dotenv`]], [[8aea7ee11874a883|`get_load_dotenv`]], [[8d30d6787839cebc|`show_server_banner`]], [[9ce48d7b871b9d0f|`setdefault`]], [[ba360a90a9d4811d|`get_debug_flag`]].\n\nAlso invokes external/library routines: `bool`, `cast`, `is_running_from_reloader`, `partition`, `run_simple`, `secho`.\n\nNo internal callers were found — it is likely an entry point, a public API, or invoked dynamically (routing tables, tests, reflection).",
+"generated_by": "structural",
+"model": null,
+"level": 1,
+"unit_qname": "src/flask/app.py::Flask.run",
+"prompt_version": "1",
+"created_at": 1782967911.6863651
+}

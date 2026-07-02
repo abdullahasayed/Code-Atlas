@@ -1,0 +1,9 @@
+{
+"markdown": "### `models.py` — the domain, and nothing but the domain\n\nDefines what Orbit's data *is* and what it may *do*: the [[e3876ebbf09286c3|Task]] and [[5ffb5ad17339a54d|Project]] dataclasses, their validation, and the status state machine (`ALLOWED_TRANSITIONS`) enforced by [[b644d0bdea239f54|Task.transition]].\n\nThe file has zero imports from the rest of Orbit — no storage, no HTTP — which is the point: rules here are enforced identically whether a change arrives via the [[7e71a395a5f6f523|HTTP API]] or the [[dd133ba0ef68087f|CLI]], and they're testable with nothing but the interpreter. The exception hierarchy is small and intentional: [[a5ffcc805f581435|InvalidTransition]] *is a* [[bf087db09a336fbc|ValidationError]] *is a* `ValueError`, so callers can catch at whichever granularity they need — [[5b3a56e20eb7e5a6|the HTTP layer]] maps the two classes to different status codes (409 vs 400).",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 2,
+"unit_qname": "server/models.py",
+"prompt_version": "1",
+"created_at": 1782968868.216542
+}

@@ -1,0 +1,9 @@
+{
+"markdown": "**Per-request auth gate.** Honors the `auth_disabled` config flag first (the sample ships open — flip `ORBIT_AUTH_DISABLED=false` to arm it); otherwise demands an `Authorization: Bearer …` header and hands the token to [[96f8301f9b225861|TokenAuth.verify]]. Raises [[caf5f4ab13cde0b7|AuthError]] on any failure; [[5b3a56e20eb7e5a6|_handle]] maps it to 401. Runs *before* the body is read or the handler invoked — unauthenticated requests do minimum work.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/app.py::OrbitHandler._check_auth",
+"prompt_version": "1",
+"created_at": 1782968868.221912
+}

@@ -1,0 +1,9 @@
+{
+"markdown": "**Raised when a task is asked to move along an arrow the state machine doesn't have** — e.g. `archived → doing`. Distinct from its parent [[bf087db09a336fbc|ValidationError]] so the HTTP layer can answer **409 Conflict** (\"legal request, wrong current state\") instead of 400 (\"malformed request\"). Raised only by [[b644d0bdea239f54|Task.transition]].",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 2,
+"unit_qname": "server/models.py::InvalidTransition",
+"prompt_version": "1",
+"created_at": 1782968868.2166889
+}

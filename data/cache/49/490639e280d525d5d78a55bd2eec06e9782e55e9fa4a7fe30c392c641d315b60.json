@@ -1,0 +1,9 @@
+{
+"markdown": "Assembly: defines the [[0cc3535466f8e807|line]] closure (which captures `widths`), then builds the output — header line, a `---` rule sized per column, and one line per row — joined with newlines.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "cli/orbit_cli.py::format_table#b3",
+"prompt_version": "1",
+"created_at": 1782968868.2142782
+}

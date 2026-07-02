@@ -1,0 +1,9 @@
+{
+"markdown": "Assembly: resolve config (parameter or [[8450cb9bdcd3541d|load_config]]), build the store, attach router/auth/config to the handler *class*, construct `ThreadingHTTPServer`, print the one startup line.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "server/app.py::serve#b1",
+"prompt_version": "1",
+"created_at": 1782968868.2224407
+}

@@ -1,0 +1,9 @@
+{
+"markdown": "Standard Error-subclass boilerplate done right: call `super(message)` so stack traces work, fix up `name` for readable console output, attach the `status` code for programmatic handling.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "web/api.js::ApiError.constructor",
+"prompt_version": "1",
+"created_at": 1782968868.2226167
+}

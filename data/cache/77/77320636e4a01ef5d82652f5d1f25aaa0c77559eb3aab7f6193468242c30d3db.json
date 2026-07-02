@@ -1,0 +1,9 @@
+{
+"markdown": "`pop(id, None)` and compare: one operation determines both \"did it exist\" and \"it's gone now\". Save only if it existed.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "server/storage.py::JsonStore.delete_task#b2",
+"prompt_version": "1",
+"created_at": 1782968868.2189732
+}

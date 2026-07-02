@@ -1,0 +1,9 @@
+{
+"markdown": "Per-key work: read `ORBIT_<KEY>`; skip if unset; otherwise coerce by the *default's* type — bool names accept `1/true/yes/on`, int names go through `int()`, everything else stays a string. This is why `DEFAULTS` is the single source of truth for both names and types.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "shared/config.py::_env_overrides#b2",
+"prompt_version": "1",
+"created_at": 1782968868.2163496
+}

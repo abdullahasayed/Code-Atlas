@@ -1,0 +1,9 @@
+{
+"markdown": "Children handling: `.flat()` so array-valued children (a `.map()` result) nest naturally; `instanceof Node` decides append-as-is vs `createTextNode` — the text-node path is the XSS safety.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "web/dom.js::el#b3",
+"prompt_version": "1",
+"created_at": 1782968868.2234502
+}

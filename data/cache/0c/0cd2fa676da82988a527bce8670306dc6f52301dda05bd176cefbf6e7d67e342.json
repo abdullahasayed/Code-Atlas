@@ -1,0 +1,9 @@
+{
+"markdown": "Assemble the `<li>`: status-bearing classes (`task-doing` etc. drive the CSS), a `data-id` for debugging, main span (title + badge + date) and the actions span.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "web/views.js::renderTaskRow#b4",
+"prompt_version": "1",
+"created_at": 1782968868.2239473
+}

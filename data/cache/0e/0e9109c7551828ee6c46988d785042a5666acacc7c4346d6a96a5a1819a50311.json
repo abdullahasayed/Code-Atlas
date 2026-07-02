@@ -1,0 +1,9 @@
+{
+"markdown": "**`POST /api/tasks/{id}/status`** — the wire form of a state-machine move; 409s from [[b644d0bdea239f54|Task.transition]] surface here as ApiErrors that [[2abe8e39ecbc7c50|advance]] shows in the banner.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "web/api.js::OrbitApi.setStatus",
+"prompt_version": "1",
+"created_at": 1782968868.2230966
+}

@@ -1,0 +1,9 @@
+{
+"markdown": "**`DELETE /api/tasks/{id}`** — used by the ✕ button via [[2797fbdc8630ee7e|remove]].",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "web/api.js::OrbitApi.deleteTask",
+"prompt_version": "1",
+"created_at": 1782968868.223141
+}

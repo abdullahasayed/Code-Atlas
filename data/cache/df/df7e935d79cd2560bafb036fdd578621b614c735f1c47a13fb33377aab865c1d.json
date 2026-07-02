@@ -1,0 +1,9 @@
+{
+"markdown": "**Every byte Orbit sends passes through here**: serialize, `send_response(status)`, Content-Type/Content-Length headers, `Access-Control-Allow-Origin: *` (which is what lets the [[340ada642cb5bac3|web client]] call from another origin during development), write. One choke point = uniform responses and one place to add compression or logging later.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/app.py::OrbitHandler._send_json",
+"prompt_version": "1",
+"created_at": 1782968868.2216766
+}

@@ -1,0 +1,9 @@
+{
+"markdown": "The real work: if the file exists, parse JSON (OSError/JSONDecodeError → [[87024421060b9209|StorageError]] with cause chained via `from e`), then rebuild both dicts keyed by id through the models' validating `from_dict`. Sets `_loaded` regardless — an absent file yields a valid empty board.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "server/storage.py::JsonStore.load#b2",
+"prompt_version": "1",
+"created_at": 1782968868.218311
+}

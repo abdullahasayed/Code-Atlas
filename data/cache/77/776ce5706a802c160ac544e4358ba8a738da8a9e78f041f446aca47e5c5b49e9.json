@@ -1,0 +1,9 @@
+{
+"markdown": "The prefix-match fallback: filters all tasks by `id.startswith(args.id)` and demands exactly one hit — zero or several is an error (`no unique task`), because guessing which task the user meant would be worse than asking them to type another character.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "cli/orbit_cli.py::cmd_done#b2",
+"prompt_version": "1",
+"created_at": 1782968868.215047
+}

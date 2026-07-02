@@ -1,0 +1,9 @@
+{
+"markdown": "Rejects titles that are empty *after* cleaning — catching `\"\"`, `\"   \"`, and `\"\\t\\n\"` alike with one check on the normalized value.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "server/models.py::validate_title#b2",
+"prompt_version": "1",
+"created_at": 1782968868.2168937
+}

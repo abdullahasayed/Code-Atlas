@@ -1,0 +1,9 @@
+{
+"markdown": "Destructure into `user`, `issued_at`, `signature` — trusting nothing yet; these are attacker-controlled strings until the signature check passes.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "server/auth.py::TokenAuth.verify#b2",
+"prompt_version": "1",
+"created_at": 1782968868.220375
+}

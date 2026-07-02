@@ -1,0 +1,9 @@
+{
+"markdown": "**Base exception for \"user input broke a model rule\"** — empty titles, unknown statuses, bad colors. Subclasses `ValueError`, so even code that's never heard of Orbit handles it sanely. The HTTP layer maps it to **400 Bad Request** in [[5b3a56e20eb7e5a6|_handle]]; the CLI prints it to stderr. Parent of [[a5ffcc805f581435|InvalidTransition]].",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 2,
+"unit_qname": "server/models.py::ValidationError",
+"prompt_version": "1",
+"created_at": 1782968868.2166178
+}

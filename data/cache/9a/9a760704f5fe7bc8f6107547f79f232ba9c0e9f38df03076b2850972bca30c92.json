@@ -1,0 +1,9 @@
+{
+"markdown": "**The full redraw: state → screen, wholesale.** [[b2ecc7a993edbd14|clear]] the root, then append in fixed order: error banner (if any), stats strip (if loaded), the add/search form, and the board via [[7032f22afd45b59d|renderTaskList]] fed by [[1f2a708a8d579025|visibleTasks]] — with the mutation callbacks (`onAdvance`, `onDelete`) injected as arrows binding back to this instance. No diffing; every call builds every node. The honest trade: O(board) work per paint buys zero reconciliation bugs.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "web/app.js::OrbitApp.render",
+"prompt_version": "1",
+"created_at": 1782968868.2250063
+}

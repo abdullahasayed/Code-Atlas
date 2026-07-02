@@ -1,0 +1,9 @@
+{
+"markdown": "### `server/` — the HTTP API and every business rule\n\nThis module is Orbit's core: five files that split the classic web-service concerns so cleanly that each file has exactly one reason to change.\n\n[[2f5b059f53733d94|models.py]] defines *what* (task/project invariants and the status state machine); [[745f23b0c7a743b4|storage.py]] defines *where* (atomic JSON persistence via [[fb59dc961fcf87aa|JsonStore]]); [[9947b864fc85b43f|router.py]] defines *which handler* (pattern → handler dispatch); [[9ccf1e01f62d349a|auth.py]] defines *who* (stateless HMAC tokens); and [[7e71a395a5f6f523|app.py]] is the only file that knows about all the others, wiring them onto Python's stdlib HTTP server.\n\nThe dependency arrows only point downward — `app → {router, storage, models, auth}` and `storage → models` — so the lower layers can be tested without a running server. Note what's *absent*: no framework, no ORM, no middleware stack. The [[8dbd2f73cb3b1af6|cli]] module reuses the bottom two layers directly, which is the strongest hint that the layering is real and not decorative.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 3,
+"unit_qname": "server",
+"prompt_version": "1",
+"created_at": 1782968868.2134204
+}

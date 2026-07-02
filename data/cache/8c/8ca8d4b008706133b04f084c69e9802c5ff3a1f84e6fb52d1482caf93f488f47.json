@@ -1,0 +1,9 @@
+{
+"markdown": "## Orbit — a task tracker in three thin layers\n\nOrbit is a deliberately small task tracker that shows a classic three-surface architecture: one storage core, consumed by two independent front ends.\n\n**The shape of the system.** All state lives in a single JSON file owned by [[fb59dc961fcf87aa|JsonStore]]. Above it sit two peers that never talk to each other: the [[3086bdb5e4ff24d5|server]] module exposes the board over HTTP (routing in [[9947b864fc85b43f|router.py]], transport in [[7e71a395a5f6f523|app.py]]), while the [[8dbd2f73cb3b1af6|cli]] module skips HTTP entirely and opens the same store directly — which is why the CLI works offline and why both surfaces can never disagree about what a task is. The browser client in [[cb2c917f71262c1a|web]] is the third surface: it talks to the server through the fetch wrapper in [[6ab5034d39fb211e|api.js]].\n\n**Where the rules live.** Business rules are concentrated in [[2f5b059f53733d94|models.py]]: a task's legal state changes are a small state machine (`todo → doing → done → archived`), enforced by [[b644d0bdea239f54|Task.transition]] no matter which surface asks. Everything else — [[9ccf1e01f62d349a|HMAC token auth]], [[fcdbcade78852b71|layered config]] — is supporting cast.\n\n**Reading order for newcomers:** start at [[e3876ebbf09286c3|Task]] (the vocabulary), then [[4ae02d480856c9c1|build_router]] (the API surface), then follow one request down through [[7d1ba45b222bb0d3|Router.dispatch]] into storage.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 4,
+"unit_qname": "",
+"prompt_version": "1",
+"created_at": 1782968868.213217
+}

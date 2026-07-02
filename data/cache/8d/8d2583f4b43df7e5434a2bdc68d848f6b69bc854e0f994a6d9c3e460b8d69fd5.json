@@ -1,0 +1,9 @@
+{
+"markdown": "Ensure loaded, snapshot the values into a fresh list — callers get a copy they can filter without mutating store state.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "server/storage.py::JsonStore.list_tasks#b1",
+"prompt_version": "1",
+"created_at": 1782968868.2185566
+}

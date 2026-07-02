@@ -1,0 +1,9 @@
+{
+"markdown": "**Insert-or-replace a project and persist** — structurally identical to [[2e3b3cb5a559a834|upsert_task]], operating on the projects dict.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/storage.py::JsonStore.upsert_project",
+"prompt_version": "1",
+"created_at": 1782968868.21912
+}

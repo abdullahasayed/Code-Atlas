@@ -1,0 +1,9 @@
+{
+"markdown": "**The persistence layer: whole board in RAM, one JSON file on disk.**\n\nReads go through lazy [[546eb47f56e4a0ff|load]] (first access parses the file; subsequent calls no-op via the `_loaded` flag). Every mutation — [[2e3b3cb5a559a834|upsert_task]], [[bd24ae5e91fd183c|delete_task]], [[f82dd8a61d790529|upsert_project]] — takes the `RLock`, applies the change to the in-memory dicts, and immediately calls atomic [[35308a9a7dafc2c4|save]]. Write-through, not write-behind: durability over throughput, the right trade at this scale.\n\nQuery helpers ([[f260547626d850e7|list_tasks]] with its urgent-first ordering, [[197f91e3e09bf547|stats]] for the dashboard) keep presentation-ordering decisions in one place, shared by CLI and web. Known limit, worth knowing: two *processes* can interleave load/save and lose an update — the lock only serializes threads within one process.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 2,
+"unit_qname": "server/storage.py::JsonStore",
+"prompt_version": "1",
+"created_at": 1782968868.2180862
+}

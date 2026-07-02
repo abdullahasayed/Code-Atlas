@@ -1,0 +1,9 @@
+{
+"markdown": "Root parser setup: program name `orbit`, description, and a *required* subcommand — running bare `orbit` prints usage instead of doing something implicit.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "cli/orbit_cli.py::build_parser#b1",
+"prompt_version": "1",
+"created_at": 1782968868.2153802
+}

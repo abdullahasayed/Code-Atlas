@@ -1,0 +1,9 @@
+{
+"markdown": "The empty-board early exit: prints `no tasks` (mentioning the status filter if one was active) and returns 0 — an empty list is not an error.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "cli/orbit_cli.py::cmd_list#b2",
+"prompt_version": "1",
+"created_at": 1782968868.2148001
+}

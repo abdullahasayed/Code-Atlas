@@ -1,0 +1,9 @@
+{
+"markdown": "Content-Length extraction with a double default: missing header → `0` via the `or 0` — the sentinel for \"no body\".",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "server/app.py::OrbitHandler._read_body#b1",
+"prompt_version": "1",
+"created_at": 1782968868.221755
+}

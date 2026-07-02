@@ -1,0 +1,9 @@
+{
+"markdown": "**Issues and verifies HMAC-signed bearer tokens.** Constructed once in [[98d04240b4fdd3b9|serve]] with the configured secret; [[a0a5da7fa5dbec13|issue]] mints `user:timestamp:signature`, [[96f8301f9b225861|verify]] recomputes and checks. Stateless by design — nothing stored per token, so verification scales and survives restarts, at the price of no per-token revocation. The `__init__` refuses secrets under 8 chars: short secrets make the HMAC brute-forceable, so it fails at construction rather than quietly running insecure.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 2,
+"unit_qname": "server/auth.py::TokenAuth",
+"prompt_version": "1",
+"created_at": 1782968868.2200766
+}

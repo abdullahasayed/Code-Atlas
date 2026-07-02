@@ -1,0 +1,9 @@
+{
+"markdown": "The blocking loop: `serve_forever()` until Ctrl-C, with the KeyboardInterrupt handler calling `shutdown()` so in-flight requests finish before exit.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "server/app.py::serve#b2",
+"prompt_version": "1",
+"created_at": 1782968868.2224839
+}

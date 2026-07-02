@@ -1,0 +1,9 @@
+{
+"markdown": "The hit branch: auth → parse query (`parse_qs`) and body → invoke the closure → send its `(status, payload)`. Then the four-rung exception ladder (401/409/400/500) — the subclass-before-parent ordering of 409 above 400 is the one line a refactorer must not reorder.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "server/app.py::OrbitHandler._handle#b3",
+"prompt_version": "1",
+"created_at": 1782968868.2221227
+}

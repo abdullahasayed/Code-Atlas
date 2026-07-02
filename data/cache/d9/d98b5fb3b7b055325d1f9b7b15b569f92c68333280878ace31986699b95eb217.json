@@ -1,0 +1,9 @@
+{
+"markdown": "**Applies the search filter**: empty filter short-circuits to the full list (no copy); otherwise case-insensitive `includes` on titles, using the query already lowercased by the constructor's debounced handler. Called only by [[521bb8b1e4cc4e37|render]] — filtering is a *view* concern and never mutates `state.tasks`.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "web/app.js::OrbitApp.visibleTasks",
+"prompt_version": "1",
+"created_at": 1782968868.2249677
+}

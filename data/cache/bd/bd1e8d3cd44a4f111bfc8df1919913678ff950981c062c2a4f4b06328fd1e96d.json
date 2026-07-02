@@ -1,0 +1,9 @@
+{
+"markdown": "**Does this route match this request?** Method check first (cheap string compare), then the regex; returns `groupdict()` — e.g. `{\"id\": \"abc123\"}` — on a hit, `None` on a miss. The subtle contract: an empty dict is a *successful* match of a pattern with no placeholders, which is why callers must test `is not None` rather than truthiness — a bug-in-waiting this codebase gets right in [[7d1ba45b222bb0d3|dispatch]].",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/router.py::Route.match",
+"prompt_version": "1",
+"created_at": 1782968868.2194996
+}

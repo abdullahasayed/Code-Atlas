@@ -1,0 +1,9 @@
+{
+"markdown": "The route table: seven `router.add` calls binding methods and `{id}`-patterns to the closures above, then `return router`. Reads top-to-bottom as the API reference: list/create on the collection, get/delete on the item, status as a sub-resource, projects, stats.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "server/app.py::build_router#b9",
+"prompt_version": "1",
+"created_at": 1782968868.221203
+}

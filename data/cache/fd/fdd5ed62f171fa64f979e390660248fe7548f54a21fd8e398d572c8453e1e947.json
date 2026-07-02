@@ -1,0 +1,9 @@
+{
+"markdown": "Bounded read of exactly `length` bytes, then `json.loads` with the decode error rewrapped as [[bf087db09a336fbc|ValidationError]] — \"client sent garbage\" is a 400-class problem, and the mapping table already knows that.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "server/app.py::OrbitHandler._read_body#b3",
+"prompt_version": "1",
+"created_at": 1782968868.2218518
+}

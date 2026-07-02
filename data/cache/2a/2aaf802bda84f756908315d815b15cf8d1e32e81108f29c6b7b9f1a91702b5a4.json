@@ -1,0 +1,9 @@
+{
+"markdown": "**Pattern → compiled regex**: swaps every `{name}` for the named group `(?P<name>[^/]+)`, anchors with `^…$`, compiles once at registration. `[^/]+` (not `.+`) is the load-bearing detail — a placeholder matches exactly one path segment, so `/api/tasks/{id}` cannot swallow `/api/tasks/abc/status`. Match results surface as `groupdict()` params in [[3f4584e59564c41a|Route.match]].",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/router.py::compile_path",
+"prompt_version": "1",
+"created_at": 1782968868.219392
+}

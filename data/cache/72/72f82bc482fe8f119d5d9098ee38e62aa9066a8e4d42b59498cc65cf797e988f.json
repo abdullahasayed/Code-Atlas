@@ -1,0 +1,9 @@
+{
+"markdown": "The length cap (200 chars), applied after normalization so padding whitespace can't dodge it. Keeps CLI tables and web rows renderable.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "server/models.py::validate_title#b3",
+"prompt_version": "1",
+"created_at": 1782968868.216937
+}

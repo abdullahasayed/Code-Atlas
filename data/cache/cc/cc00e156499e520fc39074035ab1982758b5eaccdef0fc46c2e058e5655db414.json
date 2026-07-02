@@ -1,0 +1,9 @@
+{
+"markdown": "**Collects `ORBIT_*` environment variables into an overrides dict**, coercing each value to the type of its default: bools accept `1/true/yes/on`, ints go through `int()`, strings pass through. Only keys present in `DEFAULTS` are looked up at all — the environment can't invent new settings, and `int('abc')` raising loudly on garbage is deliberate (env typos *should* fail fast, unlike the forgiving [[222f402a0f2f4820|file reader]]). Top layer of the precedence chain.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "shared/config.py::_env_overrides",
+"prompt_version": "1",
+"created_at": 1782968868.2162318
+}

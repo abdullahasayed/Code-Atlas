@@ -1,0 +1,9 @@
+{
+"markdown": "### `app.py` — where everything meets the network\n\nThe composition root: the only file in Orbit that imports all four collaborators. Three layers inside: [[4ae02d480856c9c1|build_router]] declares the API (seven endpoints as closures over a shared [[fb59dc961fcf87aa|JsonStore]]); [[ca70e95337f9cf68|OrbitHandler]] adapts Python's stdlib `BaseHTTPRequestHandler` to the router and — its real job — translates model exceptions into status codes (401/409/400/500); [[98d04240b4fdd3b9|serve]] assembles config → store → router → threaded server and blocks.\n\nThe exception-mapping table in [[5b3a56e20eb7e5a6|_handle]] is the file's best idea: handlers and models raise domain exceptions and *never think about HTTP*, keeping status-code policy in exactly one place. The stdlib-server choice (no Flask/FastAPI) is deliberate for a teaching sample: every byte of request handling is visible in this file.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 2,
+"unit_qname": "server/app.py",
+"prompt_version": "1",
+"created_at": 1782968868.220687
+}

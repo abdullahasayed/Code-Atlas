@@ -1,0 +1,9 @@
+{
+"markdown": "Return the existence flag — the caller decides whether a miss is an error (HTTP 404) or just information.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "server/storage.py::JsonStore.delete_task#b3",
+"prompt_version": "1",
+"created_at": 1782968868.2190073
+}

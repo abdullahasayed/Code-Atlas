@@ -1,0 +1,9 @@
+{
+"markdown": "### `views.js` — pure rendering: state in, DOM out\n\nEvery function here is a pure transformation to DOM built with [[61834b1f3b77b1c0|el]]: no fetches, no globals, no state — behavior arrives as callback parameters (`onAdvance`, `onDelete`) that [[64a6504017474fec|app.js]] injects. That inversion is the file's design lesson: views decide *what a click means structurally*, the app decides *what it does*.\n\nPieces: [[d1bca15ca8940306|renderTaskRow]] (one task with its action buttons), [[7032f22afd45b59d|renderTaskList]] (the three-column board), [[8455fd097ab80d4b|renderStats]] (header counts), [[95c46bf04d7c6a71|renderError]] (dismissible banner), [[931ee16ff6f3015b|priorityBadge]] (colored pill). The `STATUS_FLOW` map at the top mirrors the *happy path* of the server's [[2f5b059f53733d94|state machine]] — the UI offers only the forward arrow; the server remains the enforcer.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 2,
+"unit_qname": "web/views.js",
+"prompt_version": "1",
+"created_at": 1782968868.223669
+}

@@ -1,0 +1,9 @@
+{
+"markdown": "**Dict → Task, ignoring unknown keys.** Filters the input against `cls.__dataclass_fields__` before calling the constructor, so a data file written by a *newer* Orbit (with extra fields) still loads in an older one — cheap forward compatibility. Crucially, construction runs [[5c38ae009a78f473|__post_init__]], so deserialized data is validated exactly like fresh input. Used by [[546eb47f56e4a0ff|JsonStore.load]] and the POST handler in [[13ee741f16cb857e|create_task]].",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/models.py::Task.from_dict",
+"prompt_version": "1",
+"created_at": 1782968868.2176585
+}

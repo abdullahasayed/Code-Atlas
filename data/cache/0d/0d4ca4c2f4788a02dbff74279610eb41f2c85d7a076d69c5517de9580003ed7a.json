@@ -1,0 +1,9 @@
+{
+"markdown": "Builds the serializable payload: both dicts flattened to lists via the models' `to_dict`. Shape matches what [[546eb47f56e4a0ff|load]] expects — the round-trip contract lives in these two methods.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "server/storage.py::JsonStore.save#b1",
+"prompt_version": "1",
+"created_at": 1782968868.2184021
+}

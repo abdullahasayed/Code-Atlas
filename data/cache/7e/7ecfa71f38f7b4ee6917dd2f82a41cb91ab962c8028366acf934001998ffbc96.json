@@ -1,0 +1,9 @@
+{
+"markdown": "Take the lock — deletion is a compound load-mutate-save sequence that must not interleave with other writers.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "server/storage.py::JsonStore.delete_task#b1",
+"prompt_version": "1",
+"created_at": 1782968868.218937
+}

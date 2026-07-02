@@ -1,0 +1,9 @@
+{
+"markdown": "Bucket loop: each task lands in its status's array; the `if` guard silently drops archived tasks (and any unknown status) from the board view.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "web/views.js::renderTaskList#b2",
+"prompt_version": "1",
+"created_at": 1782968868.2240913
+}

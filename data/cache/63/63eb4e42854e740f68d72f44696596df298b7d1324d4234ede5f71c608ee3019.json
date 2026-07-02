@@ -1,0 +1,9 @@
+{
+"markdown": "**The lookup at the heart of every request**: scan routes in order, return `(handler, params)` at the first hit, `(None, {})` if nothing matches.\n\nThe miss-value design is the interesting part — no exception, because a miss is normal control flow that [[5b3a56e20eb7e5a6|the caller]] turns into 404 (or, after consulting [[b47a5668132c2af9|allowed_methods]], 405). Note the `is not None` test against [[3f4584e59564c41a|match]]'s return: an empty params dict from a placeholder-less route like `GET /api/stats` is still a successful match.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/router.py::Router.dispatch",
+"prompt_version": "1",
+"created_at": 1782968868.219701
+}

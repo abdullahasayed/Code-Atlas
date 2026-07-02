@@ -1,0 +1,9 @@
+{
+"markdown": "### `app.js` — the loop that owns everything\n\nThe client's brain: [[fa2e80a789d921c0|OrbitApp]] holds the single state bag (from [[20d38609bc1d8bbf|createState]]) and runs the one-directional cycle — user action → [[340ada642cb5bac3|API call]] → [[7a3c5587e42815fd|refresh]] re-fetches everything → [[521bb8b1e4cc4e37|render]] rebuilds the DOM from scratch.\n\nRe-fetch-then-redraw (instead of patching local state optimistically) trades a round-trip for a guarantee: the screen always shows what the server persisted, and error handling collapses to one pattern. [[adf1fb24ff6b52a9|bootstrap]] mounts the app on `#orbit-root`, handling the DOM-ready race at import time. Wholesale redraw is O(board size) — fine here, and the honest answer to \"when do I need a framework?\" is \"when this stops being fine\".",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 2,
+"unit_qname": "web/app.js",
+"prompt_version": "1",
+"created_at": 1782968868.2243042
+}

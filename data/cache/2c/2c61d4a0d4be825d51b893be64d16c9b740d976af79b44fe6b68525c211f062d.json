@@ -1,0 +1,9 @@
+{
+"markdown": "**Bumps `updated_at` to now.** Trivial by design — the discipline is that every mutation path calls it (see [[b644d0bdea239f54|transition]]), keeping \"when did this last change\" trustworthy without an ORM's dirty-tracking.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/models.py::Task.touch",
+"prompt_version": "1",
+"created_at": 1782968868.2174976
+}

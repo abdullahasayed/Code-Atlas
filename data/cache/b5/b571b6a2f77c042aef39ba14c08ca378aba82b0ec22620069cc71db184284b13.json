@@ -1,0 +1,9 @@
+{
+"markdown": "**Validates the secret, stores it as bytes.** The ≥8-char check is a guardrail against `secret=\"x\"` in production; encoding once here keeps [[eddb03215c85227f|_sign]] clean. Raising `ValueError` at construction means a misconfigured server dies at startup, not at first login.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/auth.py::TokenAuth.__init__",
+"prompt_version": "1",
+"created_at": 1782968868.220114
+}

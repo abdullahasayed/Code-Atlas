@@ -1,0 +1,9 @@
+{
+"markdown": "**Dict → Project with unknown-key filtering**, mirroring [[82d509fcac074a83|Task.from_dict]] — same forward-compatibility trick, same re-validation on load.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/models.py::Project.from_dict",
+"prompt_version": "1",
+"created_at": 1782968868.2178931
+}

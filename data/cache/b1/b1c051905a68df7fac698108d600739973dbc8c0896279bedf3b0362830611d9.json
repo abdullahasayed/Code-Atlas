@@ -1,0 +1,9 @@
+{
+"markdown": "### `app.py`\n\nPython file, 1325 lines of code, in module [[1cd0f2ac06d42724|`flask`]].\n\nDefines 1 class: [[21e00d74ddd1b09d|`Flask`]].\n\nContains 3 functions — the largest are [[753ec81f8140dff6|`add_ctx`]], [[1cd607156439f6f5|`remove_ctx`]], [[e4d65150b60e9a5c|`_make_timedelta`]].\n\n**Depends on** [[0468de807a37c863|`templating.py`]], [[05989e46eac9920f|`sessions.py`]], [[264a2d588f471633|`wrappers.py`]], [[2cdff0ba6b4f4013|`app.py`]], [[377cddc7f8b4fc9e|`globals.py`]], [[729c9befad02f16f|`ctx.py`]], [[7fe42ccf2f33f8ec|`signals.py`]], [[96a723816154b7a9|`testing.py`]] and 3 more.\n\nExternal libraries used: `_typeshed`, `click`, `collections`, `datetime`, `functools`, `inspect`, `itertools`, `os`.\n\n**Used by** [[6fee2cbe20e7126b|`__init__.py`]], [[f600c8af0f03960a|`cli.py`]], [[729c9befad02f16f|`ctx.py`]], [[377cddc7f8b4fc9e|`globals.py`]], [[05989e46eac9920f|`sessions.py`]], [[96a723816154b7a9|`testing.py`]] — changes here ripple to them.",
+"generated_by": "structural",
+"model": null,
+"level": 2,
+"unit_qname": "src/flask/app.py",
+"prompt_version": "1",
+"created_at": 1782967911.6859753
+}

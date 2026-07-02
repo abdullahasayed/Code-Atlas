@@ -1,0 +1,9 @@
+{
+"markdown": "The error construction: names the current state, the refused destination, and the sorted list of legal moves — designed to be shown verbatim to users (the web client surfaces it from the 409 body).",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "server/models.py::Task.transition#b4",
+"prompt_version": "1",
+"created_at": 1782968868.2173991
+}

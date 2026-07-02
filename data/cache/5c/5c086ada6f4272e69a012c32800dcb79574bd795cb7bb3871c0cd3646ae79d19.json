@@ -1,0 +1,9 @@
+{
+"markdown": "Conditionally build the advance button, labeled by the *current* status (\"Start\" for todo, \"Finish\" for doing, \"Archive\" for done), wired to `onAdvance(task, next)`.",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 0,
+"unit_qname": "web/views.js::renderTaskRow#b2",
+"prompt_version": "1",
+"created_at": 1782968868.2238588
+}

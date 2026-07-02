@@ -1,0 +1,9 @@
+{
+"markdown": "Just the empty `_routes` list. Underscore-private: the table's only mutation path is [[1d2a8bbdc3666147|add]], its only readers [[7d1ba45b222bb0d3|dispatch]] and [[b47a5668132c2af9|allowed_methods]].",
+"generated_by": "curated",
+"model": "claude-fable-5",
+"level": 1,
+"unit_qname": "server/router.py::Router.__init__",
+"prompt_version": "1",
+"created_at": 1782968868.219591
+}
